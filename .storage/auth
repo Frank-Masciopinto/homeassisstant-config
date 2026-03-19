@@ -1,0 +1,222 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "auth",
+  "data": {
+    "users": [
+      {
+        "id": "ada15f4c442842f5919c5a5d412abb97",
+        "group_ids": [
+          "system-read-only"
+        ],
+        "is_owner": false,
+        "is_active": true,
+        "name": "Home Assistant Content",
+        "system_generated": true,
+        "local_only": false
+      },
+      {
+        "id": "0daf1d07818349b994d47e7bde0006fb",
+        "group_ids": [
+          "system-admin"
+        ],
+        "is_owner": false,
+        "is_active": true,
+        "name": "Home Assistant Cast",
+        "system_generated": true,
+        "local_only": false
+      },
+      {
+        "id": "e70e2f52226841c999cd5cdd55dfab28",
+        "group_ids": [
+          "system-admin"
+        ],
+        "is_owner": true,
+        "is_active": true,
+        "name": "Home",
+        "system_generated": false,
+        "local_only": false
+      }
+    ],
+    "groups": [
+      {
+        "id": "system-admin",
+        "name": "Administrators"
+      },
+      {
+        "id": "system-users",
+        "name": "Users"
+      },
+      {
+        "id": "system-read-only",
+        "name": "Read Only"
+      }
+    ],
+    "credentials": [
+      {
+        "id": "61d5dec07db7459e86da60b5bebb3311",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "auth_provider_type": "homeassistant",
+        "auth_provider_id": null,
+        "data": {
+          "username": "home"
+        }
+      }
+    ],
+    "refresh_tokens": [
+      {
+        "id": "ba5cb27052bb4174a24a49ca0da10dac",
+        "user_id": "ada15f4c442842f5919c5a5d412abb97",
+        "client_id": null,
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "system",
+        "created_at": "2025-12-05T13:48:31.518797+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "51966da1901247d7c8299230347401994a6e7b0e71bc4bcd86db2a029aaa9ff1a94bbac82af7f60be6c39f326a7607121ac35d2a282941e93957d0c31656d050",
+        "jwt_key": "6e2820b1390341e57503758e3f0f4234f9c775f3bdc5acd33f2bb669f506ed796e0220f2f0df5840c4ef1cb94588e013587f060217599252035789bfbd74b933",
+        "last_used_at": null,
+        "last_used_ip": null,
+        "expire_at": null,
+        "credential_id": null,
+        "version": "2025.12.0"
+      },
+      {
+        "id": "5b7918e08dc7410a807015f0be523780",
+        "user_id": "0daf1d07818349b994d47e7bde0006fb",
+        "client_id": null,
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "system",
+        "created_at": "2025-12-05T13:48:35.292652+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "96016ef4826e5a090718e308e67bcbd9ed19ae6ec0711750d0888f252e4b82f970718380ab03562fe525e403f26b2f0fa1ca2fc16db64cad9b497702ec3b0994",
+        "jwt_key": "00c9316213419bb462fcc77bec1c66016b544d72ece773be5a3adcca0eef08f16120121458a0114c31ff1873ad15892784b4654ac07b93fe64acabd417e13004",
+        "last_used_at": null,
+        "last_used_ip": null,
+        "expire_at": null,
+        "credential_id": null,
+        "version": "2025.12.0"
+      },
+      {
+        "id": "7524038a0b724e91827036d7f620e5af",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "http://localhost:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2025-12-05T13:58:20.899397+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "778d6ce76b14bc0a782f8bbb4f9967d38c10d74b0a9660c05f7c7894573dbceb1396db2e1c2ba9955b1b1807d837cfc6850fb23c1ca9bbfd81e3a4c2ae0b8164",
+        "jwt_key": "7447a5b2c1fc202ff843f9b0997d18f0e22b3d6fd84d5ae916e6a44850551a05fb63acaa772120757d431ca7f24e583eca4ab8860f8f31698b4fdfa766804de5",
+        "last_used_at": "2026-03-11T15:56:30.965056+00:00",
+        "last_used_ip": "::1",
+        "expire_at": 1781020590.965056,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2025.12.0"
+      },
+      {
+        "id": "d366cb86391e461cb776898febf3d12a",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "http://192.168.31.210:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-20T09:20:55.819370+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "af6a3c445ece94cb1e8c7331003747be295eb0a36b3c25773107d08bf9a5e0f2a9362ebd011859e3e4e03b16f54dbf7707ef313ba39690dc2d06c65699e7e2ee",
+        "jwt_key": "259352551abf7cb274b83b08bf3a1eff82f1f82ee72f9707b313376489526e52fec8e328505f6799f9a73889126675374bc6e4c33e3bec7ed1606e668c43fa3d",
+        "last_used_at": "2026-02-21T13:16:27.055173+00:00",
+        "last_used_ip": "192.168.31.210",
+        "expire_at": 1779455787.055173,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2025.12.0"
+      },
+      {
+        "id": "6e10f0fb1bf14e65b68f3e7c6a4878dd",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "http://192.168.31.210:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-20T10:18:54.038729+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "a5df401e5278897b33167595d7db9c1fc4e1a494f9db503938d2dee1707276b3f6368a5feef3213157a61abc29d2564fc97340c7a6d37d3aace4d43d170b776b",
+        "jwt_key": "dfa4448cad5b0f1c2f3072fb285d2ba356ed891c4e030cdbfbdaa37c7a9ae71db74292170c05219b039268f0d0eaf344fa05db465c9497a2fa25770eaf7c0579",
+        "last_used_at": "2026-02-20T10:18:54.038806+00:00",
+        "last_used_ip": "192.168.31.210",
+        "expire_at": 1779358734.038806,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2026.2.2"
+      },
+      {
+        "id": "2ebfbe9871514c27832570722b7c0448",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "https://home.masciopin.to/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-21T13:14:53.463343+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "44bde56a233bb671019cf8ff6e7682c264640e4df46ea765fc6ef8fc9f7149479f6889af206bedd13480fb230e72882beb88bb9c39989ec905e0e032e237371f",
+        "jwt_key": "ff094b7aa204154a4f43e5876abfa7502fbd09a73d974cbf5e32321a3fc8595eedcdaae57a751e78c4aead8d05c2a8c46ec26bebea31431ff81f28c3b213cdf5",
+        "last_used_at": "2026-02-21T13:14:53.463395+00:00",
+        "last_used_ip": "83.25.92.202",
+        "expire_at": 1779455693.463395,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2026.2.2"
+      },
+      {
+        "id": "9c22fd864e024e439e08c4a156bee51a",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "https://home.masciopin.to/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-21T13:16:13.610128+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "453e817a6b72fdfcaedfe787186b687736961c2d4fad2332d1144a1d2fb4d8df818e9c618149bf6598083e959a1fb740b28cc0661253ff63df9d43d101d0a801",
+        "jwt_key": "1adf1c358eb6df26c024695c66b3784506f10d8ca5572f612bbb8a555aca21211602057dcf76c5997aebb27b97d467f6d77365cd7a331bdf35ac4c6a83c9c4a8",
+        "last_used_at": "2026-02-21T13:16:13.610230+00:00",
+        "last_used_ip": "83.25.92.202",
+        "expire_at": 1779455773.61023,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2026.2.2"
+      },
+      {
+        "id": "16826a43390c4b438e960bbfb62cc6c5",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "https://home.masciopin.to/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-21T14:26:34.012412+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "8d53b4e715fa14819082e338f959baf47f431f21ca6b8721d83e7d83e9b1789e2188e57709436935eaa75911bd9ee6e99c84c71e0d655a88710bffc1ff25b629",
+        "jwt_key": "26c5217e34bf5128fd9b48d63968bc6dca3296178df727777120811d7edb4f3a2175de5118f7a8d0b89c8de20c0f6d38839c1b59cd1d53e97ea6c797d4fb67ae",
+        "last_used_at": "2026-02-21T14:26:34.012475+00:00",
+        "last_used_ip": "83.25.92.202",
+        "expire_at": 1779459994.012475,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2026.2.2"
+      },
+      {
+        "id": "17b6f83fc0204105b20ee71832112780",
+        "user_id": "e70e2f52226841c999cd5cdd55dfab28",
+        "client_id": "https://home.masciopin.to/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-03-03T20:38:43.402332+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "3f0d6f0ecf756ddfaf7e4fa52e1d59f2ec0895e23dfb5bae14ef448315e7f86c42df8ef3e64fbad07b0ea32f9d1e634f4a2b436c3b759ba032bc854b72e49812",
+        "jwt_key": "57f34f9ea5d19f0c61228d109d3ea09875c9b3b47a3a560885bde0cb157d37b39b68e96b7443fb3be849eb595fb6419af56ac6d463040504d798d745bb5c2244",
+        "last_used_at": "2026-03-11T12:55:53.521857+00:00",
+        "last_used_ip": "83.8.156.21",
+        "expire_at": 1781009753.521857,
+        "credential_id": "61d5dec07db7459e86da60b5bebb3311",
+        "version": "2026.2.2"
+      }
+    ]
+  }
+}

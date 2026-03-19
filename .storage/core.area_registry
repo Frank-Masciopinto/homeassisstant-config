@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "minor_version": 9,
+  "key": "core.area_registry",
+  "data": {
+    "areas": [
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:sofa",
+        "id": "living_room",
+        "labels": [],
+        "name": "Living Room",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T13:56:53.003247+00:00",
+        "modified_at": "2025-12-05T13:56:53.003249+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:stove",
+        "id": "kitchen",
+        "labels": [],
+        "name": "Kitchen",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T13:56:53.003323+00:00",
+        "modified_at": "2025-12-05T13:56:53.003324+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": null,
+        "humidity_entity_id": null,
+        "icon": "mdi:bed",
+        "id": "bedroom",
+        "labels": [],
+        "name": "Bedroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T13:56:53.003361+00:00",
+        "modified_at": "2025-12-05T13:56:53.003362+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first",
+        "humidity_entity_id": null,
+        "icon": "mdi:bathtub",
+        "id": "upstair_bathroom",
+        "labels": [],
+        "name": "Upstair Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T14:09:48.227741+00:00",
+        "modified_at": "2025-12-05T14:09:48.227749+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first",
+        "humidity_entity_id": null,
+        "icon": "mdi:stairs-box",
+        "id": "corridor",
+        "labels": [],
+        "name": "Corridor",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T14:12:09.297078+00:00",
+        "modified_at": "2025-12-05T14:12:09.297086+00:00"
+      },
+      {
+        "aliases": [
+          "Leonardo Room",
+          "Stanzetta di Leonardo"
+        ],
+        "floor_id": "first",
+        "humidity_entity_id": null,
+        "icon": "mdi:teddy-bear",
+        "id": "leo_room",
+        "labels": [],
+        "name": "Leo Room",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T14:14:02.686638+00:00",
+        "modified_at": "2025-12-05T14:14:02.686645+00:00"
+      },
+      {
+        "aliases": [
+          "Downstairs"
+        ],
+        "floor_id": "ground",
+        "humidity_entity_id": null,
+        "icon": "mdi:shower",
+        "id": "downstairs_bathroom",
+        "labels": [],
+        "name": "Downstairs Bathroom",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T15:29:04.038041+00:00",
+        "modified_at": "2025-12-05T15:29:04.038049+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "ground",
+        "humidity_entity_id": null,
+        "icon": "mdi:door",
+        "id": "entrance",
+        "labels": [],
+        "name": "Entrance",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T15:31:44.488037+00:00",
+        "modified_at": "2025-12-05T15:31:44.488045+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "first",
+        "humidity_entity_id": null,
+        "icon": "mdi:briefcase",
+        "id": "office",
+        "labels": [],
+        "name": "Office",
+        "picture": null,
+        "temperature_entity_id": null,
+        "created_at": "2025-12-05T15:41:56.747671+00:00",
+        "modified_at": "2025-12-05T15:41:56.747679+00:00"
+      }
+    ]
+  }
+}

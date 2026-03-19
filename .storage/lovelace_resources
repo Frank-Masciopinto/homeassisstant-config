@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace_resources",
+  "data": {
+    "items": [
+      {
+        "id": "84771e54f3484a42b8a6d9d86e6692b4",
+        "url": "/hacsfiles/lovelace-mushroom/mushroom.js?hacstag=4443503755011",
+        "type": "module"
+      },
+      {
+        "id": "e1f6d52297034d02948440b35196f377",
+        "url": "/hacsfiles/mini-graph-card/mini-graph-card-bundle.js?hacstag=1512800620130",
+        "type": "module"
+      },
+      {
+        "id": "53f071424f974ca5b4dda25005adbe98",
+        "url": "/local/photos/idle-redirect.js",
+        "type": "module"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "minor_version": 3,
+  "key": "core.floor_registry",
+  "data": {
+    "floors": [
+      {
+        "aliases": [],
+        "floor_id": "first",
+        "icon": "mdi:numeric-1",
+        "level": 1,
+        "name": "First",
+        "created_at": "2025-12-05T14:09:33.671079+00:00",
+        "modified_at": "2025-12-05T14:09:33.671086+00:00"
+      },
+      {
+        "aliases": [],
+        "floor_id": "ground",
+        "icon": "mdi:numeric-0",
+        "level": 0,
+        "name": "Ground",
+        "created_at": "2025-12-05T15:28:48.847843+00:00",
+        "modified_at": "2025-12-05T15:28:48.847852+00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1278 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "core.restore_state",
+  "data": [
+    {
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-03-11T15:56:15.554367+00:00","last_reported":"2026-03-11T15:56:15.554367+00:00","last_updated":"2026-03-11T15:56:15.554367+00:00","context":{"id":"01KKESSVT2YEE9VPYZ47MFX49W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-03-11T15:56:15.591779+00:00","last_reported":"2026-03-11T15:56:15.591779+00:00","last_updated":"2026-03-11T15:56:15.591779+00:00","context":{"id":"01KKESSVV70V1YQPH4ZD57323T","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "last_event_type": null,
+        "last_event_attributes": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"person.home","state":"unknown","attributes":{"editable":true,"id":"home","device_trackers":[],"user_id":"e70e2f52226841c999cd5cdd55dfab28","friendly_name":"Home"},"last_changed":"2026-03-11T15:56:15.802925+00:00","last_reported":"2026-03-11T15:56:23.533225+00:00","last_updated":"2026-03-11T15:56:23.533225+00:00","context":{"id":"01KKEST3KDA9G256EE6NK71BZZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-03-11T15:56:17.768405+00:00","last_reported":"2026-03-11T15:56:17.768405+00:00","last_updated":"2026-03-11T15:56:17.768405+00:00","context":{"id":"01KKESSXZ8X6V51HEAFGSEKA8K","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.mini_graph_card_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v0.13.0","in_progress":false,"latest_version":"v0.13.0","release_summary":null,"release_url":"https://github.com/kalkih/mini-graph-card/releases/v0.13.0","skipped_version":null,"title":null,"update_percentage":null,"friendly_name":"mini-graph-card update","supported_features":23},"last_changed":"2026-03-11T15:56:17.775227+00:00","last_reported":"2026-03-11T15:56:17.775227+00:00","last_updated":"2026-03-11T15:56:17.775227+00:00","context":{"id":"01KKESSXZFEMY79MZXY82JK0X1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.mushroom_update","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v5.0.11","in_progress":false,"latest_version":"v5.1.1","release_summary":null,"release_url":"https://github.com/piitaya/lovelace-mushroom/releases/v5.1.1","skipped_version":null,"title":null,"update_percentage":null,"friendly_name":"Mushroom update","supported_features":23},"last_changed":"2026-03-11T15:56:17.775485+00:00","last_reported":"2026-03-11T15:56:17.775485+00:00","last_updated":"2026-03-11T15:56:17.775485+00:00","context":{"id":"01KKESSXZFCB4F8YK67QC14JZK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.local_tuya_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"v5.2.5","in_progress":false,"latest_version":"v5.2.5","release_summary":null,"release_url":"https://github.com/rospogrigio/localtuya/releases/v5.2.5","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/localtuya/icon.png","friendly_name":"Local Tuya update","supported_features":23},"last_changed":"2026-03-11T15:56:17.775642+00:00","last_reported":"2026-03-11T15:56:17.775642+00:00","last_updated":"2026-03-11T15:56:17.775642+00:00","context":{"id":"01KKESSXZF646VPJC8DTT0CPWX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.hacs_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.0.5","in_progress":false,"latest_version":"2.0.5","release_summary":null,"release_url":"https://github.com/hacs/integration/releases/2.0.5","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/hacs/icon.png","friendly_name":"HACS update","supported_features":23},"last_changed":"2026-03-11T15:56:17.775849+00:00","last_reported":"2026-03-11T15:56:17.775849+00:00","last_updated":"2026-03-11T15:56:17.775849+00:00","context":{"id":"01KKESSXZFPT6G9RV89QS9MCFF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.ai_automation_suggester_update","state":"off","attributes":{"auto_update":false,"display_precision":0,"installed_version":"1.4.2","in_progress":false,"latest_version":"1.4.2","release_summary":null,"release_url":"https://github.com/ITSpecialist111/ai_automation_suggester/releases/1.4.2","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/ai_automation_suggester/icon.png","friendly_name":"AI Automation Suggester update","supported_features":23},"last_changed":"2026-03-11T15:56:17.775997+00:00","last_reported":"2026-03-11T15:56:17.775997+00:00","last_updated":"2026-03-11T15:56:17.775997+00:00","context":{"id":"01KKESSXZFTY5VRHYW6G5V2CXM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.extended_openai_conversation_update","state":"on","attributes":{"auto_update":false,"display_precision":0,"installed_version":"2.0.1","in_progress":false,"latest_version":"2.0.2","release_summary":null,"release_url":"https://github.com/jekalmin/extended_openai_conversation/releases/2.0.2","skipped_version":null,"title":null,"update_percentage":null,"entity_picture":"https://brands.home-assistant.io/_/extended_openai_conversation/icon.png","friendly_name":"extended_openai_conversation update","supported_features":23},"last_changed":"2026-03-11T15:56:17.776201+00:00","last_reported":"2026-03-11T15:56:17.776201+00:00","last_updated":"2026-03-11T15:56:17.776201+00:00","context":{"id":"01KKESSXZGREXEMCVRKVNQP7W4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"event.security_camera_doorbell_message","state":"unavailable","attributes":{"event_types":["triggered"],"device_class":"doorbell","friendly_name":"Security Camera Doorbell message"},"last_changed":"2026-03-12T18:46:25.257078+00:00","last_reported":"2026-03-12T18:46:25.257078+00:00","last_updated":"2026-03-12T18:46:25.257078+00:00","context":{"id":"01KKHNY5793YRBBKWF2Q4M4ZGZ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "last_event_type": "triggered",
+        "last_event_attributes": {
+          "message": ""
+        }
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.downstair_bathroom_motion_activated_light","state":"on","attributes":{"id":"1771586749900","last_triggered":"2026-03-19T11:49:38.508133+00:00","mode":"restart","current":0,"friendly_name":"Downstair bathroom [motion-activated light]"},"last_changed":"2026-03-11T15:56:20.527129+00:00","last_reported":"2026-03-19T11:51:27.394999+00:00","last_updated":"2026-03-19T11:51:27.394999+00:00","context":{"id":"01KM2YZBX2H5PM638E859BHNGR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.corridor_parrots_motion_activated_light","state":"on","attributes":{"id":"1771587038627","last_triggered":"2026-03-19T12:08:05.736036+00:00","mode":"restart","current":0,"friendly_name":"Corridor Parrots [motion-activated light]"},"last_changed":"2026-03-11T15:56:20.527317+00:00","last_reported":"2026-03-19T12:09:51.712745+00:00","last_updated":"2026-03-19T12:09:51.712745+00:00","context":{"id":"01KM3012B08BQDSHHR3PQF1KB2","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.parrot_motion_activated_light_downstairs_sensor","state":"on","attributes":{"id":"1771592872416","last_triggered":"2026-03-19T12:08:39.216469+00:00","mode":"restart","current":0,"friendly_name":"Parrot motion-activated light downstairs sensor"},"last_changed":"2026-03-11T15:56:20.527450+00:00","last_reported":"2026-03-19T12:10:18.847140+00:00","last_updated":"2026-03-19T12:10:18.847140+00:00","context":{"id":"01KM301WTZ7A8BJQBNQWNV8EH5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.outside_light_when_main_door_opens_after_sunset","state":"on","attributes":{"id":"1771594047034","last_triggered":null,"mode":"single","current":0,"friendly_name":"outside light when main door opens after sunset"},"last_changed":"2026-03-11T15:56:20.527572+00:00","last_reported":"2026-03-11T15:56:20.527572+00:00","last_updated":"2026-03-11T15:56:20.527572+00:00","context":{"id":"01KKEST0NFWFPVXJ5DKVPFQS5Z","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.outside_light_when_main_door_opens_after_sunset_2","state":"on","attributes":{"id":"1771594101196","last_triggered":"2026-03-09T10:42:21.134148+00:00","mode":"single","current":0,"friendly_name":"outside light  off when main door opens after sunset"},"last_changed":"2026-03-11T15:56:20.527679+00:00","last_reported":"2026-03-11T15:56:20.527679+00:00","last_updated":"2026-03-11T15:56:20.527679+00:00","context":{"id":"01KKEST0NF8289XHM4B3G7Q9D4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.heating_off_downstairs_after_1am","state":"on","attributes":{"id":"1771594282274","last_triggered":"2026-03-19T00:00:00.116927+00:00","mode":"single","current":0,"friendly_name":"Heating OFF Downstairs after Midnight"},"last_changed":"2026-03-11T15:56:20.527797+00:00","last_reported":"2026-03-19T00:00:00.131361+00:00","last_updated":"2026-03-19T00:00:00.131361+00:00","context":{"id":"01KM1P8N3MT1NX9X6K2JHJ605V","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.heating_on_downstairs_after_6am","state":"on","attributes":{"id":"1771594522749","last_triggered":"2026-03-19T06:00:00.261665+00:00","mode":"single","current":0,"friendly_name":"Heating ON Downstairs after 6AM"},"last_changed":"2026-03-11T15:56:20.527904+00:00","last_reported":"2026-03-19T06:00:00.275276+00:00","last_updated":"2026-03-19T06:00:00.275276+00:00","context":{"id":"01KM2AVV05AQ0HW6C6MGKM656N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"automation.turn_off_lights_downstairs_after_1_am","state":"on","attributes":{"id":"1771595015111","last_triggered":"2026-03-19T01:00:00.404991+00:00","mode":"single","current":0,"friendly_name":"Turn OFF lights downstairs after 1 AM"},"last_changed":"2026-03-11T15:56:20.528008+00:00","last_reported":"2026-03-19T01:00:05.746159+00:00","last_updated":"2026-03-19T01:00:05.746159+00:00","context":{"id":"01KM1SPP7JS2JEFDKZJDA75CY9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_error_or_battery_low","state":"unavailable","attributes":{"device_class":"problem","friendly_name":"Heater Error or battery low"},"last_changed":"2026-03-11T15:56:23.432857+00:00","last_reported":"2026-03-11T15:56:23.432857+00:00","last_updated":"2026-03-11T15:56:23.432857+00:00","context":{"id":"01KKEST3G8BFQS44HXBQ7QSJZ0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.motion_sensor","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor"},"last_changed":"2026-03-19T09:53:48.535927+00:00","last_reported":"2026-03-19T09:53:48.535927+00:00","last_updated":"2026-03-19T09:53:48.535927+00:00","context":{"id":"01KM2R7YFQJFMX3M0HRZ7TFXJ1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_office_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Office Error or battery low"},"last_changed":"2026-03-11T15:56:23.433714+00:00","last_reported":"2026-03-11T15:56:23.433714+00:00","last_updated":"2026-03-11T15:56:23.433714+00:00","context":{"id":"01KKEST3G9GTGCSNY9EDRHEB21","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_error_or_battery_low_2","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Error or battery low"},"last_changed":"2026-03-11T15:56:23.434010+00:00","last_reported":"2026-03-11T15:56:23.434010+00:00","last_updated":"2026-03-11T15:56:23.434010+00:00","context":{"id":"01KKEST3GA7ZYF8NSC6G18BZ4W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.tz3000_uw3dadam_ts0202","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor"},"last_changed":"2026-03-19T12:08:21.657602+00:00","last_reported":"2026-03-19T12:08:21.657602+00:00","last_updated":"2026-03-19T12:08:21.657602+00:00","context":{"id":"01KM2ZYACS555Y5N3YFZ2RM7C5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.main_door_sensor","state":"off","attributes":{"device_class":"opening","friendly_name":"Main Door Sensor"},"last_changed":"2026-03-19T11:51:22.099667+00:00","last_reported":"2026-03-19T11:51:22.099667+00:00","last_updated":"2026-03-19T11:51:22.099667+00:00","context":{"id":"01KM2YZ6QKFW72RJ74XM8TRAGK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.main_door_sensor_opening","state":"off","attributes":{"device_class":"opening","friendly_name":"Main Door Sensor Opening"},"last_changed":"2026-03-11T15:56:23.434801+00:00","last_reported":"2026-03-11T15:56:23.434801+00:00","last_updated":"2026-03-11T15:56:23.434801+00:00","context":{"id":"01KKEST3GADTV1B3JS3E83AGXF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_hammocks_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Hammocks Error or battery low"},"last_changed":"2026-03-11T15:56:23.435088+00:00","last_reported":"2026-03-11T15:56:23.435088+00:00","last_updated":"2026-03-11T15:56:23.435088+00:00","context":{"id":"01KKEST3GBVJBBC7E6CGY3X1HM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_kitchen_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Kitchen Error or battery low"},"last_changed":"2026-03-11T15:56:23.435369+00:00","last_reported":"2026-03-11T15:56:23.435369+00:00","last_updated":"2026-03-11T15:56:23.435369+00:00","context":{"id":"01KKEST3GBK0MX2QTDMH2XJFNS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_down_bath_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Down Bath Error or battery low"},"last_changed":"2026-03-11T15:56:23.435657+00:00","last_reported":"2026-03-11T15:56:23.435657+00:00","last_updated":"2026-03-11T15:56:23.435657+00:00","context":{"id":"01KKEST3GBC4Z209QBAC7T63XP","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.water_leakage_kitchen","state":"unavailable","attributes":{"device_class":"moisture","friendly_name":"Water Leakage Kitchen"},"last_changed":"2026-03-18T15:37:11.596298+00:00","last_reported":"2026-03-18T15:37:11.596298+00:00","last_updated":"2026-03-18T15:37:11.596298+00:00","context":{"id":"01KM0SFZNCZW95Z7T85C143001","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_leo_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Leo Error or battery low"},"last_changed":"2026-03-11T15:56:23.436271+00:00","last_reported":"2026-03-11T15:56:23.436271+00:00","last_updated":"2026-03-11T15:56:23.436271+00:00","context":{"id":"01KKEST3GC6936826MRKMNRP3V","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.heater_entrance_error_or_battery_low","state":"off","attributes":{"device_class":"problem","friendly_name":"Heater Entrance Error or battery low"},"last_changed":"2026-03-11T15:56:23.436537+00:00","last_reported":"2026-03-11T15:56:23.436537+00:00","last_updated":"2026-03-11T15:56:23.436537+00:00","context":{"id":"01KKEST3GCXZ28Y5QEZ7B0D822","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.garden_door_sensor","state":"off","attributes":{"device_class":"opening","friendly_name":"Garden Door Sensor"},"last_changed":"2026-03-11T15:56:23.436782+00:00","last_reported":"2026-03-11T15:56:23.436782+00:00","last_updated":"2026-03-11T15:56:23.436782+00:00","context":{"id":"01KKEST3GCACF600HFX4HJW9A3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.motion_sensor_corridor_down","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor Corridor Down"},"last_changed":"2026-03-19T12:08:48.794255+00:00","last_reported":"2026-03-19T12:08:48.794255+00:00","last_updated":"2026-03-19T12:08:48.794255+00:00","context":{"id":"01KM2ZZ4WT6BFGQDYA8NSK0S81","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.tz3000_uw3dadam_ts0202_2","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor Kitchen"},"last_changed":"2026-03-19T12:11:18.056941+00:00","last_reported":"2026-03-19T12:11:18.056941+00:00","last_updated":"2026-03-19T12:11:18.056941+00:00","context":{"id":"01KM303PN80MREH87GEYMKHHBV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.motion_sensor_living_room","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor Living Room"},"last_changed":"2026-03-19T12:11:03.757740+00:00","last_reported":"2026-03-19T12:11:03.757740+00:00","last_updated":"2026-03-19T12:11:03.757740+00:00","context":{"id":"01KM3038PDT5CPKPWP6S4RCPN7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.motion_sensor_bath_down","state":"off","attributes":{"device_class":"motion","friendly_name":"Motion Sensor Bath Down"},"last_changed":"2026-03-19T11:49:57.327814+00:00","last_reported":"2026-03-19T11:49:57.327814+00:00","last_updated":"2026-03-19T11:49:57.327814+00:00","context":{"id":"01KM2YWKYFX9XXVYH38K6MTE4V","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.water_leakage_upstair_bathroom","state":"off","attributes":{"device_class":"moisture","friendly_name":"Water Leakage Upstair Bathroom"},"last_changed":"2026-03-11T15:56:23.438018+00:00","last_reported":"2026-03-11T15:56:23.438018+00:00","last_updated":"2026-03-11T15:56:23.438018+00:00","context":{"id":"01KKEST3GE2XCHE0EDDB2AJSYX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"binary_sensor.tz3000_water_leakage_downstair_bathroomk4ej3ww2_ts0207","state":"off","attributes":{"device_class":"moisture","friendly_name":"Water Leakage Downstair Bathroom"},"last_changed":"2026-03-11T15:56:23.438265+00:00","last_reported":"2026-03-11T15:56:23.438265+00:00","last_updated":"2026-03-11T15:56:23.438265+00:00","context":{"id":"01KKEST3GE39MFFNY6WYQS9836","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.upstair_bathroom_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Bathroom Upstairs Identify"},"last_changed":"2026-03-11T15:56:23.439933+00:00","last_reported":"2026-03-11T15:56:23.439933+00:00","last_updated":"2026-03-11T15:56:23.439933+00:00","context":{"id":"01KKEST3GF7YY5J5ZX1SNGRZGA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.corridor_light_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Corridor Light Identify"},"last_changed":"2026-03-11T15:56:23.440230+00:00","last_reported":"2026-03-11T15:56:23.440230+00:00","last_updated":"2026-03-11T15:56:23.440230+00:00","context":{"id":"01KKEST3GGBG2EX3RGECR66A4N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.leo_room_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Leo Room Identify"},"last_changed":"2026-03-11T15:56:23.440505+00:00","last_reported":"2026-03-11T15:56:23.440505+00:00","last_updated":"2026-03-11T15:56:23.440505+00:00","context":{"id":"01KKEST3GG2Q5B7KCPC4RV6XD0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.living_room_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Living Room Identify"},"last_changed":"2026-03-11T15:56:23.440772+00:00","last_reported":"2026-03-11T15:56:23.440772+00:00","last_updated":"2026-03-11T15:56:23.440772+00:00","context":{"id":"01KKEST3GGGEZ9RZC9KGFTHTV6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.kitchen_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Kitchen Identify"},"last_changed":"2026-03-11T15:56:23.441029+00:00","last_reported":"2026-03-11T15:56:23.441029+00:00","last_updated":"2026-03-11T15:56:23.441029+00:00","context":{"id":"01KKEST3GH48TB8K7NBFJ9Y318","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.tz3000_tqlv4ug4_ts0001_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Bathroom Downstairs Identify"},"last_changed":"2026-03-11T15:56:23.441306+00:00","last_reported":"2026-03-11T15:56:23.441306+00:00","last_updated":"2026-03-11T15:56:23.441306+00:00","context":{"id":"01KKEST3GH64YH3RH88FJA83G7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.entry_outside_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Entry Outside Identify"},"last_changed":"2026-03-11T15:56:23.441587+00:00","last_reported":"2026-03-11T15:56:23.441587+00:00","last_updated":"2026-03-11T15:56:23.441587+00:00","context":{"id":"01KKEST3GHSR913T8M65EKN65Z","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.smart_plug_office_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Smart Plug Office Identify"},"last_changed":"2026-03-11T15:56:23.441876+00:00","last_reported":"2026-03-11T15:56:23.441876+00:00","last_updated":"2026-03-11T15:56:23.441876+00:00","context":{"id":"01KKEST3GH8Y7NJBS1VQ64P28Z","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.smart_plug_fridge_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Smart Plug Fridge Identify"},"last_changed":"2026-03-11T15:56:23.442331+00:00","last_reported":"2026-03-11T15:56:23.442331+00:00","last_updated":"2026-03-11T15:56:23.442331+00:00","context":{"id":"01KKEST3GJ4B7MAVT2N0ZMKA7C","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.motion_sensor_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Identify"},"last_changed":"2026-03-11T15:56:23.442574+00:00","last_reported":"2026-03-11T15:56:23.442574+00:00","last_updated":"2026-03-11T15:56:23.442574+00:00","context":{"id":"01KKEST3GJ69G81RC4NNP7SNW1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.tz3000_uw3dadam_ts0202_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Identify"},"last_changed":"2026-03-11T15:56:23.442784+00:00","last_reported":"2026-03-11T15:56:23.442784+00:00","last_updated":"2026-03-11T15:56:23.442784+00:00","context":{"id":"01KKEST3GJ8SHSC41VJCJFFS5E","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.main_door_sensor_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Main Door Sensor Identify"},"last_changed":"2026-03-11T15:56:23.443006+00:00","last_reported":"2026-03-11T15:56:23.443006+00:00","last_updated":"2026-03-11T15:56:23.443006+00:00","context":{"id":"01KKEST3GKWMCC78PVKRDDG684","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.water_leakage_kitchen_identify","state":"unavailable","attributes":{"device_class":"identify","friendly_name":"Water Leakage Kitchen Identify"},"last_changed":"2026-03-18T15:37:11.596016+00:00","last_reported":"2026-03-18T15:37:11.596016+00:00","last_updated":"2026-03-18T15:37:11.596016+00:00","context":{"id":"01KM0SFZNC0V292X2EW1Z6BA7M","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.garden_door_sensor_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Garden Door Sensor Identify"},"last_changed":"2026-03-11T15:56:23.443469+00:00","last_reported":"2026-03-11T15:56:23.443469+00:00","last_updated":"2026-03-11T15:56:23.443469+00:00","context":{"id":"01KKEST3GK7ENVC8ZGGM1TDW45","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.motion_sensor_corridor_down_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Corridor Down Identify"},"last_changed":"2026-03-11T15:56:23.443677+00:00","last_reported":"2026-03-11T15:56:23.443677+00:00","last_updated":"2026-03-11T15:56:23.443677+00:00","context":{"id":"01KKEST3GKEFQTCKC95WNTKFXM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.tz3000_uw3dadam_ts0202_identify_2","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Kitchen Identify"},"last_changed":"2026-03-11T15:56:23.444057+00:00","last_reported":"2026-03-11T15:56:23.444057+00:00","last_updated":"2026-03-11T15:56:23.444057+00:00","context":{"id":"01KKEST3GMBS8XKG9SGEHDPXRY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.motion_sensor_living_room_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Living Room Identify"},"last_changed":"2026-03-11T15:56:23.444260+00:00","last_reported":"2026-03-11T15:56:23.444260+00:00","last_updated":"2026-03-11T15:56:23.444260+00:00","context":{"id":"01KKEST3GMRG1Y9SBFQHTN1T9E","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.motion_sensor_bath_down_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Motion Sensor Bath Down Identify"},"last_changed":"2026-03-11T15:56:23.444474+00:00","last_reported":"2026-03-11T15:56:23.444474+00:00","last_updated":"2026-03-11T15:56:23.444474+00:00","context":{"id":"01KKEST3GMX1816CZRQ24J8461","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.water_leakage_upstair_bathroom_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Water Leakage Upstair Bathroom Identify"},"last_changed":"2026-03-11T15:56:23.444672+00:00","last_reported":"2026-03-11T15:56:23.444672+00:00","last_updated":"2026-03-11T15:56:23.444672+00:00","context":{"id":"01KKEST3GMMH8Y30R9MGP64VWE","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.tz3000_water_leakage_downstair_bathroomk4ej3ww2_ts0207_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Water Leakage Downstair Bathroom Identify"},"last_changed":"2026-03-11T15:56:23.444870+00:00","last_reported":"2026-03-11T15:56:23.444870+00:00","last_updated":"2026-03-11T15:56:23.444870+00:00","context":{"id":"01KKEST3GMJFV1TCGNP6TTJMMD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"button.corridor_parrots_light_identify","state":"unknown","attributes":{"device_class":"identify","friendly_name":"Corridor Parrots Light Identify"},"last_changed":"2026-03-11T15:56:23.445106+00:00","last_reported":"2026-03-11T15:56:23.445106+00:00","last_updated":"2026-03-11T15:56:23.445106+00:00","context":{"id":"01KKEST3GNXQH80F6HZDSRYZA6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater","state":"unavailable","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"icon":"mdi:heating-coil","friendly_name":"Heater Bedroom","supported_features":385},"last_changed":"2026-03-11T15:56:23.446830+00:00","last_reported":"2026-03-11T15:56:23.446830+00:00","last_updated":"2026-03-11T15:56:23.446830+00:00","context":{"id":"01KKEST3GPPN720QZ0ANPRNYD6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_office","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":24.0,"temperature":25.0,"hvac_action":"heating","occupied_heating_setpoint":2500,"system_mode":"[<SystemMode.Heat: 4>]/heat","friendly_name":"Heater Office","supported_features":385},"last_changed":"2026-03-19T06:00:00.271568+00:00","last_reported":"2026-03-19T10:41:59.850088+00:00","last_updated":"2026-03-19T10:41:59.850088+00:00","context":{"id":"01KM2V061ABZRJN3FMPFCZ2ST6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_2","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":27.0,"temperature":25.0,"hvac_action":"heating","occupied_heating_setpoint":2500,"system_mode":"[4]/heat","friendly_name":"Heater","supported_features":385},"last_changed":"2026-03-11T15:56:23.447905+00:00","last_reported":"2026-03-19T10:48:00.774750+00:00","last_updated":"2026-03-19T10:48:00.774750+00:00","context":{"id":"01KM2VB6G6HGTZWFZDCEGKAYE2","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_hammocks","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":25.0,"temperature":26.0,"hvac_action":"heating","occupied_heating_setpoint":2600,"system_mode":"[<SystemMode.Heat: 4>]/heat","friendly_name":"Heater Hammocks","supported_features":385},"last_changed":"2026-03-19T05:51:56.148885+00:00","last_reported":"2026-03-19T07:10:00.477806+00:00","last_updated":"2026-03-19T07:10:00.477806+00:00","context":{"id":"01KM2EW0RXVT9BD5BRGZSVF9HC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_kitchen","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":25.0,"temperature":18.0,"hvac_action":"idle","occupied_heating_setpoint":1800,"system_mode":"[<SystemMode.Heat: 4>]/heat","friendly_name":"Heater Kitchen","supported_features":385},"last_changed":"2026-03-19T05:51:44.300862+00:00","last_reported":"2026-03-19T12:05:06.116452+00:00","last_updated":"2026-03-19T12:05:06.116452+00:00","context":{"id":"01KM2ZRBE44FXWC2Z17G0990GT","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_down_bath","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":25.0,"temperature":26.0,"hvac_action":"heating","occupied_heating_setpoint":2600,"system_mode":"[<SystemMode.Heat: 4>]/heat","icon":"mdi:heating-coil","friendly_name":"Heater Down Bath","supported_features":385},"last_changed":"2026-03-19T06:00:00.274880+00:00","last_reported":"2026-03-19T11:12:05.198232+00:00","last_updated":"2026-03-19T11:12:05.198232+00:00","context":{"id":"01KM2WQ92ENSRNYFVATPF1KR96","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_leo","state":"heat_cool","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":22.0,"temperature":null,"hvac_action":"heating","occupied_heating_setpoint":2300,"system_mode":"[1]/heat_cool","friendly_name":"Heater Leo","supported_features":385},"last_changed":"2026-03-11T15:56:23.449895+00:00","last_reported":"2026-03-19T11:50:15.891603+00:00","last_updated":"2026-03-19T11:50:15.891603+00:00","context":{"id":"01KM2YX62KB4MDRFKKQ8KPNPF3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"climate.heater_entrance","state":"heat","attributes":{"hvac_modes":["off","heat"],"min_temp":5.0,"max_temp":30.0,"current_temperature":19.0,"temperature":17.0,"hvac_action":"idle","occupied_heating_setpoint":1700,"system_mode":"[<SystemMode.Heat: 4>]/heat","friendly_name":"Heater Entrance","supported_features":385},"last_changed":"2026-03-19T06:00:00.269500+00:00","last_reported":"2026-03-19T07:46:06.843581+00:00","last_updated":"2026-03-19T07:46:06.843581+00:00","context":{"id":"01KM2GY4BVECPZ5A2W34J48KCN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.upstair_bathroom","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Bathroom Upstairs","supported_features":8},"last_changed":"2026-03-19T10:20:51.867599+00:00","last_reported":"2026-03-19T10:20:51.867599+00:00","last_updated":"2026-03-19T10:20:51.867599+00:00","context":{"id":"01KM2SSFRV9BGZ7VS76J9HB01S","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.corridor_light","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Corridor Light","supported_features":8},"last_changed":"2026-03-19T11:52:38.885455+00:00","last_reported":"2026-03-19T11:52:38.885455+00:00","last_updated":"2026-03-19T11:52:38.885455+00:00","context":{"id":"01KM2Z1HQ5W0YHESBMM3Q0E0SR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.leo_room","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Leo Room","supported_features":8},"last_changed":"2026-03-18T19:10:09.023389+00:00","last_reported":"2026-03-18T19:10:09.023389+00:00","last_updated":"2026-03-18T19:10:09.023389+00:00","context":{"id":"01KM15NXKZ5BESM3F1E9QXJBZB","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.living_room","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Living Room","supported_features":8},"last_changed":"2026-03-18T18:06:27.992229+00:00","last_reported":"2026-03-18T18:06:27.992229+00:00","last_updated":"2026-03-18T18:06:27.992229+00:00","context":{"id":"01KM121A4R8NZC2KFZM051TKCZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.kitchen","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Kitchen","supported_features":8},"last_changed":"2026-03-19T11:43:09.479934+00:00","last_reported":"2026-03-19T11:43:09.479934+00:00","last_updated":"2026-03-19T11:43:09.479934+00:00","context":{"id":"01KM2YG5N7RYVD4TWMXEC10ZPM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.tz3000_tqlv4ug4_ts0001","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Bathroom Downstairs","supported_features":8},"last_changed":"2026-03-19T11:51:27.393414+00:00","last_reported":"2026-03-19T11:51:27.393749+00:00","last_updated":"2026-03-19T11:51:27.393414+00:00","context":{"id":"01KM2YW1JA55T04TM1QTAKXVEN","parent_id":"01KM2YW1J7Z08YZ9YQPC3FRAZ8","user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.entry_outside_light","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Entry Inside","supported_features":8},"last_changed":"2026-03-19T11:50:52.957116+00:00","last_reported":"2026-03-19T11:50:52.957116+00:00","last_updated":"2026-03-19T11:50:52.957116+00:00","context":{"id":"01KM2YYA8XPVPSNDYSF74DSZ3R","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.entry_outside_light_2","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"icon":"mdi:home-variant-outline","friendly_name":"Entry Outside","supported_features":8},"last_changed":"2026-03-19T01:33:19.220850+00:00","last_reported":"2026-03-19T01:33:19.220850+00:00","last_updated":"2026-03-19T01:33:19.220850+00:00","context":{"id":"01KM1VKGZMWVEPK34MHMRVGKN3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"light.corridor_parrots_light","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"off_with_transition":false,"off_brightness":null,"friendly_name":"Corridor Parrots Light","supported_features":8},"last_changed":"2026-03-19T12:09:51.711163+00:00","last_reported":"2026-03-19T12:10:18.846762+00:00","last_updated":"2026-03-19T12:09:51.711163+00:00","context":{"id":"01KM2ZXTV7FA22ECHASZW73JJ5","parent_id":"01KM2ZXTV5KSXX28ZN0PDFD1HK","user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_local_temperature_offset","state":"unavailable","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Local temperature offset"},"last_changed":"2026-03-11T15:56:23.454018+00:00","last_reported":"2026-03-11T15:56:23.454018+00:00","last_updated":"2026-03-11T15:56:23.454018+00:00","context":{"id":"01KKEST3GYG0P36AW776B2QNR5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_office_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Office Local temperature offset"},"last_changed":"2026-03-11T15:56:23.454423+00:00","last_reported":"2026-03-11T15:56:23.454423+00:00","last_updated":"2026-03-11T15:56:23.454423+00:00","context":{"id":"01KKEST3GY8VNNKK58BTFPW4ZC","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_local_temperature_offset_2","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Local temperature offset"},"last_changed":"2026-03-11T15:56:23.454681+00:00","last_reported":"2026-03-11T15:56:23.454681+00:00","last_updated":"2026-03-11T15:56:23.454681+00:00","context":{"id":"01KKEST3GY116XRMJTNC3RK8EW","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_hammocks_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Hammocks Local temperature offset"},"last_changed":"2026-03-11T15:56:23.454917+00:00","last_reported":"2026-03-11T15:56:23.454917+00:00","last_updated":"2026-03-11T15:56:23.454917+00:00","context":{"id":"01KKEST3GYMFJPFA613PYPVJB3","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_kitchen_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Kitchen Local temperature offset"},"last_changed":"2026-03-11T15:56:23.455176+00:00","last_reported":"2026-03-11T15:56:23.455176+00:00","last_updated":"2026-03-11T15:56:23.455176+00:00","context":{"id":"01KKEST3GZH1X5BBV6SAVT2YZD","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_down_bath_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Down Bath Local temperature offset"},"last_changed":"2026-03-11T15:56:23.455617+00:00","last_reported":"2026-03-11T15:56:23.455617+00:00","last_updated":"2026-03-11T15:56:23.455617+00:00","context":{"id":"01KKEST3GZ6EX8CXSFNB7WA3P5","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_leo_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Leo Local temperature offset"},"last_changed":"2026-03-11T15:56:23.455882+00:00","last_reported":"2026-03-11T15:56:23.455882+00:00","last_updated":"2026-03-11T15:56:23.455882+00:00","context":{"id":"01KKEST3GZ73VE78H87X5M8AEZ","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"number.heater_entrance_local_temperature_offset","state":"unknown","attributes":{"min":-6,"max":6,"step":1,"mode":"auto","unit_of_measurement":"°C","friendly_name":"Heater Entrance Local temperature offset"},"last_changed":"2026-03-11T15:56:23.456110+00:00","last_reported":"2026-03-11T15:56:23.456110+00:00","last_updated":"2026-03-11T15:56:23.456110+00:00","context":{"id":"01KKEST3H0CZ70MGRMTVSM89E7","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_max_value": 6,
+        "native_min_value": -6,
+        "native_step": 1,
+        "native_unit_of_measurement": "°C",
+        "native_value": null
+      },
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.upstair_bathroom_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Bathroom Upstairs Power on state"},"last_changed":"2026-03-11T15:56:23.457241+00:00","last_reported":"2026-03-11T15:56:23.457241+00:00","last_updated":"2026-03-11T15:56:23.457241+00:00","context":{"id":"01KKEST3H194X1W2K4PG8FR2K3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.upstair_bathroom_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Bathroom Upstairs Backlight mode"},"last_changed":"2026-03-11T15:56:23.457481+00:00","last_reported":"2026-03-11T15:56:23.457481+00:00","last_updated":"2026-03-11T15:56:23.457481+00:00","context":{"id":"01KKEST3H1EPY9R5PD22CJ4YSN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.corridor_light_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Corridor Light Power on state"},"last_changed":"2026-03-11T15:56:23.457716+00:00","last_reported":"2026-03-11T15:56:23.457716+00:00","last_updated":"2026-03-11T15:56:23.457716+00:00","context":{"id":"01KKEST3H16WKDFKZP700JV3JD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.corridor_light_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Corridor Light Backlight mode"},"last_changed":"2026-03-11T15:56:23.457942+00:00","last_reported":"2026-03-11T15:56:23.457942+00:00","last_updated":"2026-03-11T15:56:23.457942+00:00","context":{"id":"01KKEST3H1XXS90C6W4TV8WZMS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.leo_room_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Leo Room Power on state"},"last_changed":"2026-03-11T15:56:23.458196+00:00","last_reported":"2026-03-11T15:56:23.458196+00:00","last_updated":"2026-03-11T15:56:23.458196+00:00","context":{"id":"01KKEST3H21ZN74C2Z4224A7AA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.leo_room_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Leo Room Backlight mode"},"last_changed":"2026-03-11T15:56:23.458430+00:00","last_reported":"2026-03-11T15:56:23.458430+00:00","last_updated":"2026-03-11T15:56:23.458430+00:00","context":{"id":"01KKEST3H2QHN33Q95WXV6QT8D","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.living_room_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Living Room Power on state"},"last_changed":"2026-03-11T15:56:23.458655+00:00","last_reported":"2026-03-11T15:56:23.458655+00:00","last_updated":"2026-03-11T15:56:23.458655+00:00","context":{"id":"01KKEST3H2R4KCAH18D94M51CS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.living_room_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Living Room Backlight mode"},"last_changed":"2026-03-11T15:56:23.458895+00:00","last_reported":"2026-03-11T15:56:23.458895+00:00","last_updated":"2026-03-11T15:56:23.458895+00:00","context":{"id":"01KKEST3H25A9S671Y8C4MSAHV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.kitchen_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Kitchen Power on state"},"last_changed":"2026-03-11T15:56:23.459122+00:00","last_reported":"2026-03-11T15:56:23.459122+00:00","last_updated":"2026-03-11T15:56:23.459122+00:00","context":{"id":"01KKEST3H3D0N7KWJSC3ZJA5Z8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.kitchen_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Kitchen Backlight mode"},"last_changed":"2026-03-11T15:56:23.459356+00:00","last_reported":"2026-03-11T15:56:23.459356+00:00","last_updated":"2026-03-11T15:56:23.459356+00:00","context":{"id":"01KKEST3H32X9ZBQRJD7YB64JJ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.tz3000_tqlv4ug4_ts0001_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Bathroom Downstairs Power on state"},"last_changed":"2026-03-11T15:56:23.459570+00:00","last_reported":"2026-03-11T15:56:23.459570+00:00","last_updated":"2026-03-11T15:56:23.459570+00:00","context":{"id":"01KKEST3H37GTXJSGKK0SVDMP4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.tz3000_tqlv4ug4_ts0001_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Bathroom Downstairs Backlight mode"},"last_changed":"2026-03-11T15:56:23.459797+00:00","last_reported":"2026-03-11T15:56:23.459797+00:00","last_updated":"2026-03-11T15:56:23.459797+00:00","context":{"id":"01KKEST3H3P821KVREF7DYYM7N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.entry_outside_power_on_state","state":"LastState","attributes":{"options":["Off","On","LastState"],"friendly_name":"Entry Outside Power on state"},"last_changed":"2026-03-11T15:56:23.460067+00:00","last_reported":"2026-03-11T15:56:23.460067+00:00","last_updated":"2026-03-11T15:56:23.460067+00:00","context":{"id":"01KKEST3H4JCZ0N6G3H6S0SVY9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.entry_outside_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Entry Outside Backlight mode"},"last_changed":"2026-03-11T15:56:23.460357+00:00","last_reported":"2026-03-11T15:56:23.460357+00:00","last_updated":"2026-03-11T15:56:23.460357+00:00","context":{"id":"01KKEST3H4XJ5KK3D72KHNPAM9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_office_start_up_behavior","state":"Off","attributes":{"options":["Off","On","Toggle","PreviousValue"],"friendly_name":"Smart Plug Office Start-up behavior"},"last_changed":"2026-03-11T15:56:23.460593+00:00","last_reported":"2026-03-11T15:56:23.460593+00:00","last_updated":"2026-03-11T15:56:23.460593+00:00","context":{"id":"01KKEST3H4GVF8XBD2ZG87AQKD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_office_power_on_state","state":"Off","attributes":{"options":["Off","On","LastState"],"friendly_name":"Smart Plug Office Power on state"},"last_changed":"2026-03-11T15:56:23.460809+00:00","last_reported":"2026-03-11T15:56:23.460809+00:00","last_updated":"2026-03-11T15:56:23.460809+00:00","context":{"id":"01KKEST3H4QVCWRXAH49A2PKGS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_office_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Smart Plug Office Backlight mode"},"last_changed":"2026-03-11T15:56:23.461030+00:00","last_reported":"2026-03-11T15:56:23.461030+00:00","last_updated":"2026-03-11T15:56:23.461030+00:00","context":{"id":"01KKEST3H506P7S7FE3PRY3WEJ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_fridge_start_up_behavior","state":"Off","attributes":{"options":["Off","On","Toggle","PreviousValue"],"friendly_name":"Smart Plug Fridge Start-up behavior"},"last_changed":"2026-03-11T15:56:23.461267+00:00","last_reported":"2026-03-11T15:56:23.461267+00:00","last_updated":"2026-03-11T15:56:23.461267+00:00","context":{"id":"01KKEST3H5JM0ZXQ546TT4R1V0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_fridge_power_on_state","state":"Off","attributes":{"options":["Off","On","LastState"],"friendly_name":"Smart Plug Fridge Power on state"},"last_changed":"2026-03-11T15:56:23.461481+00:00","last_reported":"2026-03-11T15:56:23.461481+00:00","last_updated":"2026-03-11T15:56:23.461481+00:00","context":{"id":"01KKEST3H59JT8NQ7BPNF2KTAA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.smart_plug_fridge_backlight_mode","state":"LightWhenOn","attributes":{"options":["Off","LightWhenOn","LightWhenOff"],"friendly_name":"Smart Plug Fridge Backlight mode"},"last_changed":"2026-03-11T15:56:23.461689+00:00","last_reported":"2026-03-11T15:56:23.461689+00:00","last_updated":"2026-03-11T15:56:23.461689+00:00","context":{"id":"01KKEST3H56HBAP68RCXA4W6YK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.corridor_parrots_light_start_up_behavior","state":"On","attributes":{"options":["Off","On","Toggle","PreviousValue"],"friendly_name":"Corridor Parrots Light Start-up behavior"},"last_changed":"2026-03-11T15:56:23.461911+00:00","last_reported":"2026-03-11T15:56:23.461911+00:00","last_updated":"2026-03-11T15:56:23.461911+00:00","context":{"id":"01KKEST3H5QDTPERBDNNP5Y0B0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"select.corridor_parrots_light_power_on_state","state":"On","attributes":{"options":["Off","On","LastState"],"friendly_name":"Corridor Parrots Light Power on state"},"last_changed":"2026-03-11T15:56:23.462129+00:00","last_reported":"2026-03-11T15:56:23.462129+00:00","last_updated":"2026-03-11T15:56:23.462129+00:00","context":{"id":"01KKEST3H6H2Y1Q7N3ZWZHPJGS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.upstair_bathroom_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Bathroom Upstairs Power"},"last_changed":"2026-03-11T15:56:23.472338+00:00","last_reported":"2026-03-11T15:56:23.472338+00:00","last_updated":"2026-03-11T15:56:23.472338+00:00","context":{"id":"01KKEST3HGVZ4H6C2JX5MYCGPJ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.upstair_bathroom_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Bathroom Upstairs Current"},"last_changed":"2026-03-11T15:56:23.472767+00:00","last_reported":"2026-03-11T15:56:23.472767+00:00","last_updated":"2026-03-11T15:56:23.472767+00:00","context":{"id":"01KKEST3HG1QPQJQ9QK7C8BNV8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.upstair_bathroom_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Bathroom Upstairs Voltage"},"last_changed":"2026-03-11T15:56:23.473261+00:00","last_reported":"2026-03-11T15:56:23.473261+00:00","last_updated":"2026-03-11T15:56:23.473261+00:00","context":{"id":"01KKEST3HHW4K30D33AHCMHV9H","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.upstair_bathroom_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Bathroom Upstairs Summation delivered"},"last_changed":"2026-03-11T15:56:23.473723+00:00","last_reported":"2026-03-11T15:56:23.473723+00:00","last_updated":"2026-03-11T15:56:23.473723+00:00","context":{"id":"01KKEST3HH99V60GVF8B9PBCJG","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.corridor_light_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Corridor Light Power"},"last_changed":"2026-03-11T15:56:23.474732+00:00","last_reported":"2026-03-11T15:56:23.474732+00:00","last_updated":"2026-03-11T15:56:23.474732+00:00","context":{"id":"01KKEST3HJ6AYZNXBE6E81NYQD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.corridor_light_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Corridor Light Current"},"last_changed":"2026-03-11T15:56:23.475113+00:00","last_reported":"2026-03-11T15:56:23.475113+00:00","last_updated":"2026-03-11T15:56:23.475113+00:00","context":{"id":"01KKEST3HK6JWPT6G9GZF52Q86","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.corridor_light_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Corridor Light Voltage"},"last_changed":"2026-03-11T15:56:23.475577+00:00","last_reported":"2026-03-11T15:56:23.475577+00:00","last_updated":"2026-03-11T15:56:23.475577+00:00","context":{"id":"01KKEST3HKG0ZEF4E79J6QVQGT","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.corridor_light_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Corridor Light Summation delivered"},"last_changed":"2026-03-11T15:56:23.475998+00:00","last_reported":"2026-03-11T15:56:23.475998+00:00","last_updated":"2026-03-11T15:56:23.475998+00:00","context":{"id":"01KKEST3HKCSQ07VWGB3YYN9YT","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.leo_room_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Leo Room Power"},"last_changed":"2026-03-11T15:56:23.476775+00:00","last_reported":"2026-03-11T15:56:23.476775+00:00","last_updated":"2026-03-11T15:56:23.476775+00:00","context":{"id":"01KKEST3HM5A0H5A0KC657VN87","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.leo_room_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Leo Room Current"},"last_changed":"2026-03-11T15:56:23.477159+00:00","last_reported":"2026-03-11T15:56:23.477159+00:00","last_updated":"2026-03-11T15:56:23.477159+00:00","context":{"id":"01KKEST3HNCK4M0NHS3ZY48NXH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.leo_room_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Leo Room Voltage"},"last_changed":"2026-03-11T15:56:23.477650+00:00","last_reported":"2026-03-11T15:56:23.477650+00:00","last_updated":"2026-03-11T15:56:23.477650+00:00","context":{"id":"01KKEST3HN1MGPB7H6ES768SSY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.leo_room_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Leo Room Summation delivered"},"last_changed":"2026-03-11T15:56:23.478091+00:00","last_reported":"2026-03-11T15:56:23.478091+00:00","last_updated":"2026-03-11T15:56:23.478091+00:00","context":{"id":"01KKEST3HP9F76MCZE1BCX6S4K","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.living_room_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Living Room Power"},"last_changed":"2026-03-11T15:56:23.478940+00:00","last_reported":"2026-03-11T15:56:23.478940+00:00","last_updated":"2026-03-11T15:56:23.478940+00:00","context":{"id":"01KKEST3HP8B1PYJNMV8GN08V1","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.living_room_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Living Room Current"},"last_changed":"2026-03-11T15:56:23.479405+00:00","last_reported":"2026-03-11T15:56:23.479405+00:00","last_updated":"2026-03-11T15:56:23.479405+00:00","context":{"id":"01KKEST3HQY85RTATEY3ZAV09Y","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.living_room_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Living Room Voltage"},"last_changed":"2026-03-11T15:56:23.479939+00:00","last_reported":"2026-03-11T15:56:23.479939+00:00","last_updated":"2026-03-11T15:56:23.479939+00:00","context":{"id":"01KKEST3HQR7CJ7ECB2Z6ME38Y","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.living_room_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Living Room Summation delivered"},"last_changed":"2026-03-11T15:56:23.480383+00:00","last_reported":"2026-03-11T15:56:23.480383+00:00","last_updated":"2026-03-11T15:56:23.480383+00:00","context":{"id":"01KKEST3HRSYPH10YQ0TX6R1CW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.kitchen_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Kitchen Power"},"last_changed":"2026-03-11T15:56:23.481159+00:00","last_reported":"2026-03-11T15:56:23.481159+00:00","last_updated":"2026-03-11T15:56:23.481159+00:00","context":{"id":"01KKEST3HSGAGJ4PJNYQ4SYE9A","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.kitchen_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Kitchen Current"},"last_changed":"2026-03-11T15:56:23.481862+00:00","last_reported":"2026-03-11T15:56:23.481862+00:00","last_updated":"2026-03-11T15:56:23.481862+00:00","context":{"id":"01KKEST3HSS1745Y2X98SCXCJM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.kitchen_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Kitchen Voltage"},"last_changed":"2026-03-11T15:56:23.482319+00:00","last_reported":"2026-03-11T15:56:23.482319+00:00","last_updated":"2026-03-11T15:56:23.482319+00:00","context":{"id":"01KKEST3HTGHZPC1D66KG49PN8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.kitchen_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Kitchen Summation delivered"},"last_changed":"2026-03-11T15:56:23.482739+00:00","last_reported":"2026-03-11T15:56:23.482739+00:00","last_updated":"2026-03-11T15:56:23.482739+00:00","context":{"id":"01KKEST3HT9YPBETSPXH2WE216","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_tqlv4ug4_ts0001_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Bathroom Downstairs Power"},"last_changed":"2026-03-11T15:56:23.483509+00:00","last_reported":"2026-03-11T15:56:23.483509+00:00","last_updated":"2026-03-11T15:56:23.483509+00:00","context":{"id":"01KKEST3HVEBN9NHA171WGWN29","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_tqlv4ug4_ts0001_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Bathroom Downstairs Current"},"last_changed":"2026-03-11T15:56:23.483880+00:00","last_reported":"2026-03-11T15:56:23.483880+00:00","last_updated":"2026-03-11T15:56:23.483880+00:00","context":{"id":"01KKEST3HVW4T8NZEX3VSSDBSK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_tqlv4ug4_ts0001_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Bathroom Downstairs Voltage"},"last_changed":"2026-03-11T15:56:23.484330+00:00","last_reported":"2026-03-11T15:56:23.484330+00:00","last_updated":"2026-03-11T15:56:23.484330+00:00","context":{"id":"01KKEST3HWB5BCB6TH3ZSYCTRW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_tqlv4ug4_ts0001_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Bathroom Downstairs Summation delivered"},"last_changed":"2026-03-11T15:56:23.484750+00:00","last_reported":"2026-03-11T15:56:23.484750+00:00","last_updated":"2026-03-11T15:56:23.484750+00:00","context":{"id":"01KKEST3HWV3RXQWBWQCPMY91R","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.entry_outside_power","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"W","device_class":"power","friendly_name":"Entry Outside Power"},"last_changed":"2026-03-11T15:56:23.485647+00:00","last_reported":"2026-03-11T15:56:23.485647+00:00","last_updated":"2026-03-11T15:56:23.485647+00:00","context":{"id":"01KKEST3HXYM1ZYWYKDJEWA3VD","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.entry_outside_current","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"A","device_class":"current","friendly_name":"Entry Outside Current"},"last_changed":"2026-03-11T15:56:23.486006+00:00","last_reported":"2026-03-11T15:56:23.486006+00:00","last_updated":"2026-03-11T15:56:23.486006+00:00","context":{"id":"01KKEST3HYNP0D5NTQ1BZ09QJF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.entry_outside_voltage","state":"0.0","attributes":{"state_class":"measurement","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Entry Outside Voltage"},"last_changed":"2026-03-11T15:56:23.486485+00:00","last_reported":"2026-03-11T15:56:23.486485+00:00","last_updated":"2026-03-11T15:56:23.486485+00:00","context":{"id":"01KKEST3HY2CQ23BEW2MTDXF2G","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.entry_outside_summation_delivered","state":"0.0","attributes":{"state_class":"total_increasing","status":"NO_ALARMS","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Entry Outside Summation delivered"},"last_changed":"2026-03-11T15:56:23.486903+00:00","last_reported":"2026-03-11T15:56:23.486903+00:00","last_updated":"2026-03-11T15:56:23.486903+00:00","context":{"id":"01KKEST3HY186506TFYBCRJJDX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_office_power","state":"88.0","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"W","device_class":"power","friendly_name":"Smart Plug Office Power"},"last_changed":"2026-03-19T12:11:21.141211+00:00","last_reported":"2026-03-19T12:11:21.141211+00:00","last_updated":"2026-03-19T12:11:21.141211+00:00","context":{"id":"01KM303SNNG0WNGS5DVDSEG9Q0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_office_current","state":"0.596","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"A","device_class":"current","friendly_name":"Smart Plug Office Current"},"last_changed":"2026-03-19T12:11:21.142073+00:00","last_reported":"2026-03-19T12:11:21.142073+00:00","last_updated":"2026-03-19T12:11:21.142073+00:00","context":{"id":"01KM303SNPCBVMQ3BSPYMDJAYA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_office_voltage","state":"241.0","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Smart Plug Office Voltage"},"last_changed":"2026-03-19T12:11:21.142455+00:00","last_reported":"2026-03-19T12:11:21.142455+00:00","last_updated":"2026-03-19T12:11:21.142455+00:00","context":{"id":"01KM303SNP2MND1TJHWJK0YXK5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_office_summation_delivered","state":"42.32","attributes":{"state_class":"total_increasing","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Smart Plug Office Summation delivered"},"last_changed":"2026-03-19T12:08:52.759863+00:00","last_reported":"2026-03-19T12:08:52.759863+00:00","last_updated":"2026-03-19T12:08:52.759863+00:00","context":{"id":"01KM2ZZ8RQH4MNHR7XBYN6X3BH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_fridge_power","state":"2.0","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"W","device_class":"power","friendly_name":"Smart Plug Fridge Power"},"last_changed":"2026-03-19T12:10:58.368220+00:00","last_reported":"2026-03-19T12:10:58.368220+00:00","last_updated":"2026-03-19T12:10:58.368220+00:00","context":{"id":"01KM3033E0ECCS35EQC7J51881","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_fridge_current","state":"0.012","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"A","device_class":"current","friendly_name":"Smart Plug Fridge Current"},"last_changed":"2026-03-19T12:10:58.369058+00:00","last_reported":"2026-03-19T12:10:58.369058+00:00","last_updated":"2026-03-19T12:10:58.369058+00:00","context":{"id":"01KM3033E1RY4BF1A1AKG5ZBVZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_fridge_voltage","state":"239.0","attributes":{"state_class":"measurement","measurement_type":"PHASE_B_MEASUREMENT","unit_of_measurement":"V","device_class":"voltage","friendly_name":"Smart Plug Fridge Voltage"},"last_changed":"2026-03-19T12:10:58.369437+00:00","last_reported":"2026-03-19T12:10:58.369437+00:00","last_updated":"2026-03-19T12:10:58.369437+00:00","context":{"id":"01KM3033E1ZARCNHYNWHGSDRJF","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.smart_plug_fridge_summation_delivered","state":"40.7","attributes":{"state_class":"total_increasing","zcl_unit_of_measurement":0,"device_type":"Electric Metering","unit_of_measurement":"kWh","device_class":"energy","friendly_name":"Smart Plug Fridge Summation delivered"},"last_changed":"2026-03-19T12:05:09.650247+00:00","last_reported":"2026-03-19T12:05:09.650247+00:00","last_updated":"2026-03-19T12:05:09.650247+00:00","context":{"id":"01KM2ZREWJDPZ3SFWSGQSQNVD4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_pi_heating_demand","state":"unavailable","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Pi heating demand"},"last_changed":"2026-03-11T15:56:23.491607+00:00","last_reported":"2026-03-11T15:56:23.491607+00:00","last_updated":"2026-03-11T15:56:23.491607+00:00","context":{"id":"01KKEST3J355VND7RYN34RFY5A","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_setpoint_change_source","state":"unavailable","attributes":{"device_class":"enum","friendly_name":"Heater Setpoint change source"},"last_changed":"2026-03-11T15:56:23.491845+00:00","last_reported":"2026-03-11T15:56:23.491845+00:00","last_updated":"2026-03-11T15:56:23.491845+00:00","context":{"id":"01KKEST3J3XKDACABERS494KYM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_timestamp","state":"unavailable","attributes":{"device_class":"timestamp","friendly_name":"Heater Timestamp"},"last_changed":"2026-03-11T15:56:23.492080+00:00","last_reported":"2026-03-11T15:56:23.492080+00:00","last_updated":"2026-03-11T15:56:23.492080+00:00","context":{"id":"01KKEST3J4X9M4MV6XX9QY3VDM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hvac_action","state":"unavailable","attributes":{"icon":"mdi:heating-coil","friendly_name":"Heater HVAC action"},"last_changed":"2026-03-11T15:56:23.492311+00:00","last_reported":"2026-03-11T15:56:23.492311+00:00","last_updated":"2026-03-11T15:56:23.492311+00:00","context":{"id":"01KKEST3J4AKMCQVCT9FHMGVD9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.motion_sensor_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Battery"},"last_changed":"2026-03-11T15:56:23.492737+00:00","last_reported":"2026-03-11T15:56:23.492737+00:00","last_updated":"2026-03-11T15:56:23.492737+00:00","context":{"id":"01KKEST3J4MJ3AD97D74MH9V1Y","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_office_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Office Pi heating demand"},"last_changed":"2026-03-11T15:56:23.493367+00:00","last_reported":"2026-03-11T15:56:23.493367+00:00","last_updated":"2026-03-11T15:56:23.493367+00:00","context":{"id":"01KKEST3J56REFRA7RA1PXS2X9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_office_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Office Setpoint change source"},"last_changed":"2026-03-11T15:56:23.493628+00:00","last_reported":"2026-03-11T15:56:23.493628+00:00","last_updated":"2026-03-11T15:56:23.493628+00:00","context":{"id":"01KKEST3J5YMP2KY7DY2RNFD6P","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_office_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Office Timestamp"},"last_changed":"2026-03-11T15:56:23.493895+00:00","last_reported":"2026-03-11T15:56:23.493895+00:00","last_updated":"2026-03-11T15:56:23.493895+00:00","context":{"id":"01KKEST3J5MAS7GGDK916XMB45","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_office_hvac_action","state":"heating","attributes":{"icon":"mdi:heating-coil","friendly_name":"Heater Office"},"last_changed":"2026-03-19T08:20:48.294090+00:00","last_reported":"2026-03-19T08:20:48.294090+00:00","last_updated":"2026-03-19T08:20:48.294090+00:00","context":{"id":"01KM2JXN16VRPMZZK8T99A3NYV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_pi_heating_demand_2","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Pi heating demand"},"last_changed":"2026-03-11T15:56:23.494709+00:00","last_reported":"2026-03-11T15:56:23.494709+00:00","last_updated":"2026-03-11T15:56:23.494709+00:00","context":{"id":"01KKEST3J6GWYFTYM5SVSSWMXY","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_setpoint_change_source_2","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Setpoint change source"},"last_changed":"2026-03-11T15:56:23.494964+00:00","last_reported":"2026-03-11T15:56:23.494964+00:00","last_updated":"2026-03-11T15:56:23.494964+00:00","context":{"id":"01KKEST3J6KTJY0CC4W2307TWH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_timestamp_2","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Timestamp"},"last_changed":"2026-03-11T15:56:23.495228+00:00","last_reported":"2026-03-11T15:56:23.495228+00:00","last_updated":"2026-03-11T15:56:23.495228+00:00","context":{"id":"01KKEST3J75VKB4WK7JCT1FM16","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hvac_action_2","state":"heating","attributes":{"icon":"mdi:heating-coil","friendly_name":"Heater"},"last_changed":"2026-03-11T15:56:23.495514+00:00","last_reported":"2026-03-11T15:56:23.495514+00:00","last_updated":"2026-03-11T15:56:23.495514+00:00","context":{"id":"01KKEST3J73MPDRMKH68SB6N9N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_uw3dadam_ts0202_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.1,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Battery"},"last_changed":"2026-03-11T15:56:23.495894+00:00","last_reported":"2026-03-11T15:56:23.495894+00:00","last_updated":"2026-03-11T15:56:23.495894+00:00","context":{"id":"01KKEST3J7ZXY9N1NEPB88DXHH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.main_door_sensor_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Main Door Sensor Battery"},"last_changed":"2026-03-11T15:56:23.496461+00:00","last_reported":"2026-03-11T15:56:23.496461+00:00","last_updated":"2026-03-11T15:56:23.496461+00:00","context":{"id":"01KKEST3J8R0JAPHNFKV38MJ39","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hammocks_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Hammocks Pi heating demand"},"last_changed":"2026-03-11T15:56:23.497079+00:00","last_reported":"2026-03-11T15:56:23.497079+00:00","last_updated":"2026-03-11T15:56:23.497079+00:00","context":{"id":"01KKEST3J9CS00P89RQPBMWY37","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hammocks_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Hammocks Setpoint change source"},"last_changed":"2026-03-11T15:56:23.497326+00:00","last_reported":"2026-03-11T15:56:23.497326+00:00","last_updated":"2026-03-11T15:56:23.497326+00:00","context":{"id":"01KKEST3J9HQR0MJGAWHMS98W0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hammocks_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Hammocks Timestamp"},"last_changed":"2026-03-11T15:56:23.497565+00:00","last_reported":"2026-03-11T15:56:23.497565+00:00","last_updated":"2026-03-11T15:56:23.497565+00:00","context":{"id":"01KKEST3J90TVPHGDJBFC1HG62","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_hammocks_hvac_action","state":"heating","attributes":{"friendly_name":"Heater Hammocks HVAC action"},"last_changed":"2026-03-19T05:52:01.344835+00:00","last_reported":"2026-03-19T05:52:01.344835+00:00","last_updated":"2026-03-19T05:52:01.344835+00:00","context":{"id":"01KM2AD7A0NXM5EFTDT4K4YBC9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_kitchen_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Kitchen Pi heating demand"},"last_changed":"2026-03-11T15:56:23.498294+00:00","last_reported":"2026-03-11T15:56:23.498294+00:00","last_updated":"2026-03-11T15:56:23.498294+00:00","context":{"id":"01KKEST3JAK8HSSMZ2DZKFPGMR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_kitchen_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Kitchen Setpoint change source"},"last_changed":"2026-03-11T15:56:23.498542+00:00","last_reported":"2026-03-11T15:56:23.498542+00:00","last_updated":"2026-03-11T15:56:23.498542+00:00","context":{"id":"01KKEST3JAP9RE10VXQFCQ59DH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_kitchen_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Kitchen Timestamp"},"last_changed":"2026-03-11T15:56:23.498782+00:00","last_reported":"2026-03-11T15:56:23.498782+00:00","last_updated":"2026-03-11T15:56:23.498782+00:00","context":{"id":"01KKEST3JAW7T9N5K8WHZNBAY9","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_kitchen_hvac_action","state":"idle","attributes":{"friendly_name":"Heater Kitchen HVAC action"},"last_changed":"2026-03-19T11:23:55.280755+00:00","last_reported":"2026-03-19T11:23:55.280755+00:00","last_updated":"2026-03-19T11:23:55.280755+00:00","context":{"id":"01KM2XCYGG67887716C5EDA51Z","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_down_bath_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Down Bath Pi heating demand"},"last_changed":"2026-03-11T15:56:23.499539+00:00","last_reported":"2026-03-11T15:56:23.499539+00:00","last_updated":"2026-03-11T15:56:23.499539+00:00","context":{"id":"01KKEST3JB904321ENKE0QEMMM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_down_bath_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Down Bath Setpoint change source"},"last_changed":"2026-03-11T15:56:23.499790+00:00","last_reported":"2026-03-11T15:56:23.499790+00:00","last_updated":"2026-03-11T15:56:23.499790+00:00","context":{"id":"01KKEST3JB3XD3X70TJQV4WNHN","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_down_bath_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Down Bath Timestamp"},"last_changed":"2026-03-11T15:56:23.500026+00:00","last_reported":"2026-03-11T15:56:23.500026+00:00","last_updated":"2026-03-11T15:56:23.500026+00:00","context":{"id":"01KKEST3JCAJ5AD415BFSGMCV8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_down_bath_hvac_action","state":"heating","attributes":{"friendly_name":"Heater Down Bath HVAC action"},"last_changed":"2026-03-18T06:00:15.059358+00:00","last_reported":"2026-03-18T06:00:15.059358+00:00","last_updated":"2026-03-18T06:00:15.059358+00:00","context":{"id":"01KKZRFJEKYAMHY19YVJ1NZRSZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.water_leakage_kitchen_battery","state":"unavailable","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"battery","friendly_name":"Water Leakage Kitchen Battery"},"last_changed":"2026-03-18T15:37:11.595632+00:00","last_reported":"2026-03-18T15:37:11.595632+00:00","last_updated":"2026-03-18T15:37:11.595632+00:00","context":{"id":"01KM0SFZNB9820X17MXWCBYTJS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_leo_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Leo Pi heating demand"},"last_changed":"2026-03-11T15:56:23.503893+00:00","last_reported":"2026-03-11T15:56:23.503893+00:00","last_updated":"2026-03-11T15:56:23.503893+00:00","context":{"id":"01KKEST3JFP552HNJBMB8BX6J6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_leo_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Leo Setpoint change source"},"last_changed":"2026-03-11T15:56:23.504169+00:00","last_reported":"2026-03-11T15:56:23.504169+00:00","last_updated":"2026-03-11T15:56:23.504169+00:00","context":{"id":"01KKEST3JG907NPAFEVJ5QNXTK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_leo_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Leo Timestamp"},"last_changed":"2026-03-11T15:56:23.504429+00:00","last_reported":"2026-03-11T15:56:23.504429+00:00","last_updated":"2026-03-11T15:56:23.504429+00:00","context":{"id":"01KKEST3JGV03HZ7ZWWFCTPG09","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_leo_hvac_action","state":"heating","attributes":{"friendly_name":"Heater Leo HVAC action"},"last_changed":"2026-03-19T11:50:15.889005+00:00","last_reported":"2026-03-19T11:50:15.889005+00:00","last_updated":"2026-03-19T11:50:15.889005+00:00","context":{"id":"01KM2YX62H3D36PDC3ZME12NPX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_entrance_pi_heating_demand","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","friendly_name":"Heater Entrance Pi heating demand"},"last_changed":"2026-03-11T15:56:23.505223+00:00","last_reported":"2026-03-11T15:56:23.505223+00:00","last_updated":"2026-03-11T15:56:23.505223+00:00","context":{"id":"01KKEST3JHNCR99EXWDXRGMVRH","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_entrance_setpoint_change_source","state":"unknown","attributes":{"device_class":"enum","friendly_name":"Heater Entrance Setpoint change source"},"last_changed":"2026-03-11T15:56:23.505501+00:00","last_reported":"2026-03-11T15:56:23.505501+00:00","last_updated":"2026-03-11T15:56:23.505501+00:00","context":{"id":"01KKEST3JHE8700P11A4RMD0QX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_entrance_timestamp","state":"unknown","attributes":{"device_class":"timestamp","friendly_name":"Heater Entrance Timestamp"},"last_changed":"2026-03-11T15:56:23.505746+00:00","last_reported":"2026-03-11T15:56:23.505746+00:00","last_updated":"2026-03-11T15:56:23.505746+00:00","context":{"id":"01KKEST3JHXGH58GWQA3BB3K9M","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.heater_entrance_hvac_action","state":"idle","attributes":{"friendly_name":"Heater Entrance HVAC action"},"last_changed":"2026-03-19T06:00:00.268420+00:00","last_reported":"2026-03-19T06:00:00.268420+00:00","last_updated":"2026-03-19T06:00:00.268420+00:00","context":{"id":"01KM2AVV0CJCDXX4M6VN7TJ85G","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.garden_door_sensor_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Garden Door Sensor Battery"},"last_changed":"2026-03-11T15:56:23.506621+00:00","last_reported":"2026-03-11T15:56:23.506621+00:00","last_updated":"2026-03-11T15:56:23.506621+00:00","context":{"id":"01KKEST3JJYKS321H0Y1CM7ZAS","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.motion_sensor_corridor_down_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Corridor Down Battery"},"last_changed":"2026-03-11T15:56:23.506998+00:00","last_reported":"2026-03-11T15:56:23.506998+00:00","last_updated":"2026-03-11T15:56:23.506998+00:00","context":{"id":"01KKEST3JJ70WF571C7HZPH05Q","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_uw3dadam_ts0202_battery_2","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Kitchen Battery"},"last_changed":"2026-03-11T15:56:23.507551+00:00","last_reported":"2026-03-11T15:56:23.507551+00:00","last_updated":"2026-03-11T15:56:23.507551+00:00","context":{"id":"01KKEST3JK93HAJ17CPPCVGRJ7","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.motion_sensor_living_room_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Living Room Battery"},"last_changed":"2026-03-11T15:56:23.508110+00:00","last_reported":"2026-03-11T15:56:23.508110+00:00","last_updated":"2026-03-11T15:56:23.508110+00:00","context":{"id":"01KKEST3JMT1V7DH623S2ZSPA8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.motion_sensor_bath_down_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.1,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Motion Sensor Bath Down Battery"},"last_changed":"2026-03-11T15:56:23.508671+00:00","last_reported":"2026-03-11T15:56:23.508671+00:00","last_updated":"2026-03-11T15:56:23.508671+00:00","context":{"id":"01KKEST3JMGPRSV2S5KAXAYPER","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.water_leakage_upstair_bathroom_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Water Leakage Upstair Bathroom Battery"},"last_changed":"2026-03-11T15:56:23.509222+00:00","last_reported":"2026-03-11T15:56:23.509222+00:00","last_updated":"2026-03-11T15:56:23.509222+00:00","context":{"id":"01KKEST3JNYN0G87FPWTKT2KB4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.tz3000_water_leakage_downstair_bathroomk4ej3ww2_ts0207_battery","state":"100.0","attributes":{"state_class":"measurement","battery_voltage":3.0,"unit_of_measurement":"%","device_class":"battery","friendly_name":"Water Leakage Downstair Bathroom Battery"},"last_changed":"2026-03-11T15:56:23.509767+00:00","last_reported":"2026-03-11T15:56:23.509767+00:00","last_updated":"2026-03-11T15:56:23.509767+00:00","context":{"id":"01KKEST3JN58JMV3J4G96YRZTW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.smart_plug_office_child_lock","state":"off","attributes":{"friendly_name":"Smart Plug Office Child lock"},"last_changed":"2026-03-11T15:56:23.511971+00:00","last_reported":"2026-03-11T15:56:23.511971+00:00","last_updated":"2026-03-11T15:56:23.511971+00:00","context":{"id":"01KKEST3JQ19YXNZKPJAGANW16","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.smart_plug_office","state":"on","attributes":{"friendly_name":"Smart Plug Office"},"last_changed":"2026-03-11T15:56:23.512230+00:00","last_reported":"2026-03-11T15:56:23.512230+00:00","last_updated":"2026-03-11T15:56:23.512230+00:00","context":{"id":"01KKEST3JRB58DKRMQMRE0PPB3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.smart_plug_fridge_child_lock","state":"off","attributes":{"friendly_name":"Smart Plug Fridge Child lock"},"last_changed":"2026-03-11T15:56:23.512469+00:00","last_reported":"2026-03-11T15:56:23.512469+00:00","last_updated":"2026-03-11T15:56:23.512469+00:00","context":{"id":"01KKEST3JR9QTGRVHDBV81W2JP","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.smart_plug_fridge","state":"on","attributes":{"friendly_name":"Smart Plug Fridge"},"last_changed":"2026-03-11T15:56:23.512723+00:00","last_reported":"2026-03-11T15:56:23.512723+00:00","last_updated":"2026-03-11T15:56:23.512723+00:00","context":{"id":"01KKEST3JRXC2TKNJ0Y5NA2F4N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_child_lock","state":"unavailable","attributes":{"friendly_name":"Heater Child lock"},"last_changed":"2026-03-11T15:56:23.512934+00:00","last_reported":"2026-03-11T15:56:23.512934+00:00","last_updated":"2026-03-11T15:56:23.512934+00:00","context":{"id":"01KKEST3JR5AKRSSV2EDVX9XEK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_frost_protection","state":"unavailable","attributes":{"friendly_name":"Heater Frost protection"},"last_changed":"2026-03-11T15:56:23.513139+00:00","last_reported":"2026-03-11T15:56:23.513139+00:00","last_updated":"2026-03-11T15:56:23.513139+00:00","context":{"id":"01KKEST3JSBYT4NKWGK4PCT031","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_scale_protection","state":"unavailable","attributes":{"friendly_name":"Heater Scale protection"},"last_changed":"2026-03-11T15:56:23.513354+00:00","last_reported":"2026-03-11T15:56:23.513354+00:00","last_updated":"2026-03-11T15:56:23.513354+00:00","context":{"id":"01KKEST3JST8DDYWZYJ4WGHV0K","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_office_child_lock","state":"off","attributes":{"friendly_name":"Heater Office Child lock"},"last_changed":"2026-03-11T15:56:23.513577+00:00","last_reported":"2026-03-11T15:56:23.513577+00:00","last_updated":"2026-03-11T15:56:23.513577+00:00","context":{"id":"01KKEST3JSQ2KK3MHMF8GPVY1X","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_office_frost_protection","state":"off","attributes":{"friendly_name":"Heater Office Frost protection"},"last_changed":"2026-03-11T15:56:23.513804+00:00","last_reported":"2026-03-11T15:56:23.513804+00:00","last_updated":"2026-03-11T15:56:23.513804+00:00","context":{"id":"01KKEST3JSSZZ0A4FN7S56ZB3K","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_office_scale_protection","state":"off","attributes":{"friendly_name":"Heater Office Scale protection"},"last_changed":"2026-03-11T15:56:23.514016+00:00","last_reported":"2026-03-11T15:56:23.514016+00:00","last_updated":"2026-03-11T15:56:23.514016+00:00","context":{"id":"01KKEST3JTBHN3K1E5R19R0XH0","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_child_lock_2","state":"off","attributes":{"friendly_name":"Heater Child lock"},"last_changed":"2026-03-11T15:56:23.514401+00:00","last_reported":"2026-03-11T15:56:23.514401+00:00","last_updated":"2026-03-11T15:56:23.514401+00:00","context":{"id":"01KKEST3JTMXZWYD33891GGMHX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_frost_protection_2","state":"off","attributes":{"friendly_name":"Heater Frost protection"},"last_changed":"2026-03-11T15:56:23.514665+00:00","last_reported":"2026-03-11T15:56:23.514665+00:00","last_updated":"2026-03-11T15:56:23.514665+00:00","context":{"id":"01KKEST3JT8V1BVCFEEZDBV35Q","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_scale_protection_2","state":"off","attributes":{"friendly_name":"Heater Scale protection"},"last_changed":"2026-03-11T15:56:23.514876+00:00","last_reported":"2026-03-11T15:56:23.514876+00:00","last_updated":"2026-03-11T15:56:23.514876+00:00","context":{"id":"01KKEST3JTEPFE30YQHZRD8ZMB","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_hammocks_child_lock","state":"off","attributes":{"friendly_name":"Heater Hammocks Child lock"},"last_changed":"2026-03-11T15:56:23.515085+00:00","last_reported":"2026-03-11T15:56:23.515085+00:00","last_updated":"2026-03-11T15:56:23.515085+00:00","context":{"id":"01KKEST3JVAD4D26RASB5EWA23","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_hammocks_frost_protection","state":"off","attributes":{"friendly_name":"Heater Hammocks Frost protection"},"last_changed":"2026-03-11T15:56:23.515306+00:00","last_reported":"2026-03-11T15:56:23.515306+00:00","last_updated":"2026-03-11T15:56:23.515306+00:00","context":{"id":"01KKEST3JV3XRJAJQNP9QYGHM3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_hammocks_scale_protection","state":"off","attributes":{"friendly_name":"Heater Hammocks Scale protection"},"last_changed":"2026-03-11T15:56:23.515515+00:00","last_reported":"2026-03-11T15:56:23.515515+00:00","last_updated":"2026-03-11T15:56:23.515515+00:00","context":{"id":"01KKEST3JVFT9HJF6JVWRHCMDB","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_kitchen_child_lock","state":"off","attributes":{"friendly_name":"Heater Kitchen Child lock"},"last_changed":"2026-03-11T15:56:23.515766+00:00","last_reported":"2026-03-11T15:56:23.515766+00:00","last_updated":"2026-03-11T15:56:23.515766+00:00","context":{"id":"01KKEST3JVPJSVDKPWR36Z2VS5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_kitchen_frost_protection","state":"off","attributes":{"friendly_name":"Heater Kitchen Frost protection"},"last_changed":"2026-03-11T15:56:23.515981+00:00","last_reported":"2026-03-11T15:56:23.515981+00:00","last_updated":"2026-03-11T15:56:23.515981+00:00","context":{"id":"01KKEST3JV3B7H85G6VVY2PNZ8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_kitchen_scale_protection","state":"off","attributes":{"friendly_name":"Heater Kitchen Scale protection"},"last_changed":"2026-03-11T15:56:23.516201+00:00","last_reported":"2026-03-11T15:56:23.516201+00:00","last_updated":"2026-03-11T15:56:23.516201+00:00","context":{"id":"01KKEST3JWNSZ9CR3AZ0BY41HK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_down_bath_child_lock","state":"off","attributes":{"friendly_name":"Heater Down Bath Child lock"},"last_changed":"2026-03-11T15:56:23.516418+00:00","last_reported":"2026-03-11T15:56:23.516418+00:00","last_updated":"2026-03-11T15:56:23.516418+00:00","context":{"id":"01KKEST3JWJQKCK2HGX0ZEPYYV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_down_bath_frost_protection","state":"off","attributes":{"friendly_name":"Heater Down Bath Frost protection"},"last_changed":"2026-03-11T15:56:23.516629+00:00","last_reported":"2026-03-11T15:56:23.516629+00:00","last_updated":"2026-03-11T15:56:23.516629+00:00","context":{"id":"01KKEST3JWDJS5V1XZ87286W71","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_down_bath_scale_protection","state":"off","attributes":{"friendly_name":"Heater Down Bath Scale protection"},"last_changed":"2026-03-11T15:56:23.516837+00:00","last_reported":"2026-03-11T15:56:23.516837+00:00","last_updated":"2026-03-11T15:56:23.516837+00:00","context":{"id":"01KKEST3JWXGNPQNP0454Z6S2D","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_leo_child_lock","state":"off","attributes":{"friendly_name":"Heater Leo Child lock"},"last_changed":"2026-03-11T15:56:23.517050+00:00","last_reported":"2026-03-11T15:56:23.517050+00:00","last_updated":"2026-03-11T15:56:23.517050+00:00","context":{"id":"01KKEST3JXNA532ZH4SY4F5RFJ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_leo_frost_protection","state":"off","attributes":{"friendly_name":"Heater Leo Frost protection"},"last_changed":"2026-03-11T15:56:23.517268+00:00","last_reported":"2026-03-11T15:56:23.517268+00:00","last_updated":"2026-03-11T15:56:23.517268+00:00","context":{"id":"01KKEST3JXQMY8MK3QPVTJE6FC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_leo_scale_protection","state":"off","attributes":{"friendly_name":"Heater Leo Scale protection"},"last_changed":"2026-03-11T15:56:23.517479+00:00","last_reported":"2026-03-11T15:56:23.517479+00:00","last_updated":"2026-03-11T15:56:23.517479+00:00","context":{"id":"01KKEST3JX72FP6Z96B45EF5Z8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_entrance_child_lock","state":"off","attributes":{"friendly_name":"Heater Entrance Child lock"},"last_changed":"2026-03-11T15:56:23.517686+00:00","last_reported":"2026-03-11T15:56:23.517686+00:00","last_updated":"2026-03-11T15:56:23.517686+00:00","context":{"id":"01KKEST3JX18RSFDDSGZ58CAXC","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_entrance_frost_protection","state":"off","attributes":{"friendly_name":"Heater Entrance Frost protection"},"last_changed":"2026-03-11T15:56:23.517892+00:00","last_reported":"2026-03-11T15:56:23.517892+00:00","last_updated":"2026-03-11T15:56:23.517892+00:00","context":{"id":"01KKEST3JX614P6DD2T726WJK5","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"switch.heater_entrance_scale_protection","state":"off","attributes":{"friendly_name":"Heater Entrance Scale protection"},"last_changed":"2026-03-11T15:56:23.518105+00:00","last_reported":"2026-03-11T15:56:23.518105+00:00","last_updated":"2026-03-11T15:56:23.518105+00:00","context":{"id":"01KKEST3JYQFF94W5SHVZVYZ92","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.upstair_bathroom_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Bathroom Upstairs Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.519751+00:00","last_reported":"2026-03-11T15:56:23.519751+00:00","last_updated":"2026-03-11T15:56:23.519751+00:00","context":{"id":"01KKEST3JZ48Q1EG0QCEP2AJRZ","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.corridor_light_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Corridor Light Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.520016+00:00","last_reported":"2026-03-11T15:56:23.520016+00:00","last_updated":"2026-03-11T15:56:23.520016+00:00","context":{"id":"01KKEST3K01W9Y0G0QV0DSVQT4","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.leo_room_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Leo Room Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.520249+00:00","last_reported":"2026-03-11T15:56:23.520249+00:00","last_updated":"2026-03-11T15:56:23.520249+00:00","context":{"id":"01KKEST3K02KS6SREETDWX4QK8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.living_room_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Living Room Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.520468+00:00","last_reported":"2026-03-11T15:56:23.520468+00:00","last_updated":"2026-03-11T15:56:23.520468+00:00","context":{"id":"01KKEST3K04Q23Z5F2DPMDMCKX","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.kitchen_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Kitchen Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.520680+00:00","last_reported":"2026-03-11T15:56:23.520680+00:00","last_updated":"2026-03-11T15:56:23.520680+00:00","context":{"id":"01KKEST3K08NSECVFFTA8QAS5B","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.tz3000_tqlv4ug4_ts0001_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Bathroom Downstairs Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.520930+00:00","last_reported":"2026-03-11T15:56:23.520930+00:00","last_updated":"2026-03-11T15:56:23.520930+00:00","context":{"id":"01KKEST3K0MAKCZSNH6T4NB797","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.entry_outside_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004a","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Entry Outside Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.521138+00:00","last_reported":"2026-03-11T15:56:23.521138+00:00","last_updated":"2026-03-11T15:56:23.521138+00:00","context":{"id":"01KKEST3K1XFF7FS3EZB142Z1E","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.smart_plug_office_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00001004","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Smart Plug Office Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.521377+00:00","last_reported":"2026-03-11T15:56:23.521377+00:00","last_updated":"2026-03-11T15:56:23.521377+00:00","context":{"id":"01KKEST3K12J4AHXAQKSXFSA1W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.smart_plug_fridge_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00001004","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Smart Plug Fridge Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.521592+00:00","last_reported":"2026-03-11T15:56:23.521592+00:00","last_updated":"2026-03-11T15:56:23.521592+00:00","context":{"id":"01KKEST3K1EXN3FQZVSSAA5SAW","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_firmware","state":"unavailable","attributes":{"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.521813+00:00","last_reported":"2026-03-11T15:56:23.521813+00:00","last_updated":"2026-03-11T15:56:23.521813+00:00","context":{"id":"01KKEST3K18Q0VER35K9B59WG6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.motion_sensor_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.522032+00:00","last_reported":"2026-03-11T15:56:23.522032+00:00","last_updated":"2026-03-11T15:56:23.522032+00:00","context":{"id":"01KKEST3K2XVTZKXPQ723RS176","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_office_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Office Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.522249+00:00","last_reported":"2026-03-11T15:56:23.522249+00:00","last_updated":"2026-03-11T15:56:23.522249+00:00","context":{"id":"01KKEST3K2SWQP39NWTJDSXECA","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_firmware_2","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.522464+00:00","last_reported":"2026-03-11T15:56:23.522464+00:00","last_updated":"2026-03-11T15:56:23.522464+00:00","context":{"id":"01KKEST3K2C8VZS1WD8QTSAR8A","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.tz3000_uw3dadam_ts0202_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.522670+00:00","last_reported":"2026-03-11T15:56:23.522670+00:00","last_updated":"2026-03-11T15:56:23.522670+00:00","context":{"id":"01KKEST3K22PKEFNZHZ9P7RK6W","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.main_door_sensor_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Main Door Sensor Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.522884+00:00","last_reported":"2026-03-11T15:56:23.522884+00:00","last_updated":"2026-03-11T15:56:23.522884+00:00","context":{"id":"01KKEST3K22HT2APTJYR161NW3","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_hammocks_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Hammocks Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.523096+00:00","last_reported":"2026-03-11T15:56:23.523096+00:00","last_updated":"2026-03-11T15:56:23.523096+00:00","context":{"id":"01KKEST3K39P8PAEKEYQNPCX3N","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_kitchen_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Kitchen Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.523323+00:00","last_reported":"2026-03-11T15:56:23.523323+00:00","last_updated":"2026-03-11T15:56:23.523323+00:00","context":{"id":"01KKEST3K382XNJ6F89EF6K02H","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_down_bath_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Down Bath Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.523537+00:00","last_reported":"2026-03-11T15:56:23.523537+00:00","last_updated":"2026-03-11T15:56:23.523537+00:00","context":{"id":"01KKEST3K3Q6FPTMDMMWES2E74","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.water_leakage_kitchen_firmware","state":"unavailable","attributes":{"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Water Leakage Kitchen Firmware","supported_features":23},"last_changed":"2026-03-18T15:37:11.596634+00:00","last_reported":"2026-03-18T15:37:11.596634+00:00","last_updated":"2026-03-18T15:37:11.596634+00:00","context":{"id":"01KM0SFZNC2QNKPCKA6J7C6WWR","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_leo_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Leo Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.523944+00:00","last_reported":"2026-03-11T15:56:23.523944+00:00","last_updated":"2026-03-11T15:56:23.523944+00:00","context":{"id":"01KKEST3K36DRCP0CBJ8ZDTD04","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.heater_entrance_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x0000004d","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Heater Entrance Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.524151+00:00","last_reported":"2026-03-11T15:56:23.524151+00:00","last_updated":"2026-03-11T15:56:23.524151+00:00","context":{"id":"01KKEST3K4QQPFJ282PQHKPR60","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.garden_door_sensor_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x10033607","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Garden Door Sensor Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.524384+00:00","last_reported":"2026-03-11T15:56:23.524384+00:00","last_updated":"2026-03-11T15:56:23.524384+00:00","context":{"id":"01KKEST3K4AP2TRQD9H6Z1WRBM","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.motion_sensor_corridor_down_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Corridor Down Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.524586+00:00","last_reported":"2026-03-11T15:56:23.524586+00:00","last_updated":"2026-03-11T15:56:23.524586+00:00","context":{"id":"01KKEST3K4YMKJXF7CP0T379D8","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.tz3000_uw3dadam_ts0202_firmware_2","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Kitchen Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.524796+00:00","last_reported":"2026-03-11T15:56:23.524796+00:00","last_updated":"2026-03-11T15:56:23.524796+00:00","context":{"id":"01KKEST3K4S57NAE61B2W37F3R","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.motion_sensor_living_room_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Living Room Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.524997+00:00","last_reported":"2026-03-11T15:56:23.524997+00:00","last_updated":"2026-03-11T15:56:23.524997+00:00","context":{"id":"01KKEST3K4FYRM7CZQNK0B6S3M","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.motion_sensor_bath_down_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000046","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Motion Sensor Bath Down Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.525215+00:00","last_reported":"2026-03-11T15:56:23.525215+00:00","last_updated":"2026-03-11T15:56:23.525215+00:00","context":{"id":"01KKEST3K5HSBAM742BR8GQENV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.water_leakage_upstair_bathroom_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000044","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Water Leakage Upstair Bathroom Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.525426+00:00","last_reported":"2026-03-11T15:56:23.525426+00:00","last_updated":"2026-03-11T15:56:23.525426+00:00","context":{"id":"01KKEST3K5G2W32RA9B8VAFYNK","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.tz3000_water_leakage_downstair_bathroomk4ej3ww2_ts0207_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x00000044","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Water Leakage Downstair Bathroom Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.525642+00:00","last_reported":"2026-03-11T15:56:23.525642+00:00","last_updated":"2026-03-11T15:56:23.525642+00:00","context":{"id":"01KKEST3K5Q659G3A56M26WFX6","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    },
+    {
+      "state": {"entity_id":"update.corridor_parrots_light_firmware","state":"unknown","attributes":{"auto_update":false,"display_precision":2,"installed_version":"0x4a013001","in_progress":false,"latest_version":null,"release_summary":null,"release_url":null,"skipped_version":null,"title":null,"update_percentage":null,"device_class":"firmware","entity_picture":"https://brands.home-assistant.io/_/zha/icon.png","friendly_name":"Corridor Parrots Light Firmware","supported_features":23},"last_changed":"2026-03-11T15:56:23.526067+00:00","last_reported":"2026-03-11T15:56:23.526067+00:00","last_updated":"2026-03-11T15:56:23.526067+00:00","context":{"id":"01KKEST3K6B7W46NN28WEJZW1G","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-03-19T12:11:24.891886+00:00"
+    }
+  ]
+}

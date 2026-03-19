@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Photo Frame</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400&family=Inter:wght@200;300&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html, body {
+    background: #000;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  /* ---------- slideshow layers ---------- */
+  .slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 2.5s cubic-bezier(.4,0,.2,1);
+    will-change: opacity;
+    overflow: hidden;
+  }
+  .slide.active { opacity: 1; }
+
+  .slide img {
+    position: absolute;
+    top: 50%; left: 50%;
+    min-width: 100vw;
+    min-height: 100vh;
+    width: auto;
+    height: auto;
+    object-fit: cover;
+    transform-origin: center center;
+    will-change: transform;
+  }
+
+  /* Ken Burns: vertical-biased pan for portrait tablet */
+  @keyframes kb1 {
+    0%   { transform: translate(-50%,-50%) scale(1.00); }
+    100% { transform: translate(-50%,-50%) scale(1.10) translate3d(0,-2%,0); }
+  }
+  @keyframes kb2 {
+    0%   { transform: translate(-50%,-50%) scale(1.08) translate3d(0,2%,0); }
+    100% { transform: translate(-50%,-50%) scale(1.00) translate3d(0,0,0); }
+  }
+  @keyframes kb3 {
+    0%   { transform: translate(-50%,-50%) scale(1.00) translate3d(0,1%,0); }
+    100% { transform: translate(-50%,-50%) scale(1.08) translate3d(0,-1.5%,0); }
+  }
+  @keyframes kb4 {
+    0%   { transform: translate(-50%,-50%) scale(1.06) translate3d(0,-1%,0); }
+    100% { transform: translate(-50%,-50%) scale(1.00) translate3d(0,1%,0); }
+  }
+
+  .kb-1 img { animation: kb1 20s ease-in-out forwards; }
+  .kb-2 img { animation: kb2 20s ease-in-out forwards; }
+  .kb-3 img { animation: kb3 20s ease-in-out forwards; }
+  .kb-4 img { animation: kb4 20s ease-in-out forwards; }
+
+  /* ---------- overlay gradient ---------- */
+  .slide::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, rgba(0,0,0,0.15) 0%, transparent 30%),
+      linear-gradient(0deg,   rgba(0,0,0,0.45) 0%, transparent 35%);
+    pointer-events: none;
+  }
+
+  /* ---------- info overlay ---------- */
+  #info {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 40px 48px;
+    z-index: 10;
+    pointer-events: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  #clock-block {
+    text-align: left;
+  }
+
+  #time {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 300;
+    font-size: 4.2rem;
+    color: rgba(255,255,255,0.92);
+    line-height: 1;
+    letter-spacing: -1px;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.5);
+  }
+
+  #date {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 200;
+    font-size: 1.15rem;
+    color: rgba(255,255,255,0.65);
+    margin-top: 6px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-shadow: 0 1px 10px rgba(0,0,0,0.4);
+  }
+
+  #progress-wrap {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    z-index: 20;
+    opacity: 0;
+    transition: opacity 0.6s;
+  }
+
+  #progress-bar {
+    height: 100%;
+    background: rgba(255,255,255,0.3);
+    width: 0%;
+    transition: width linear;
+  }
+
+
+  /* ---------- idle: hide cursor ---------- */
+  body.idle { cursor: none; }
+  body:not(.idle) { cursor: default; }
+
+
+  /* ---------- no-photos state ---------- */
+  #empty-state {
+    position: fixed;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.45);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-weight: 200;
+    font-size: 1.15rem;
+    text-align: center;
+    padding: 2rem;
+    letter-spacing: 0.5px;
+    line-height: 1.8;
+    z-index: 5;
+  }
+  #empty-state code {
+    background: rgba(255,255,255,0.08);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+  }
+</style>
+</head>
+<body class="idle">
+
+  <div id="slideA" class="slide active kb-1"><img></div>
+  <div id="slideB" class="slide kb-2"><img></div>
+
+  <div id="info">
+    <div id="clock-block">
+      <div id="time"></div>
+      <div id="date"></div>
+    </div>
+  </div>
+
+  <div id="progress-wrap"><div id="progress-bar"></div></div>
+
+
+  <div id="empty-state">
+    No photos yet.<br>
+    Run <code>python3 ~/sync-amazon-photos.py</code>
+  </div>
+
+<script>
+(function() {
+  'use strict';
+
+  const INTERVAL       = 15000;
+  const MANIFEST_URL   = '/local/photos/manifest.json';
+  const PHOTO_BASE     = '/local/photos/';
+  const DASHBOARD_URL  = '/lovelace';
+  const REFRESH_MIN    = 30;
+  const KB_VARIANTS    = 4;
+
+  let photos = [], idx = 0, activeSlide = 'A';
+  let timer = null, kbCounter = 0;
+
+  const slideA    = document.getElementById('slideA');
+  const slideB    = document.getElementById('slideB');
+  const imgA      = slideA.querySelector('img');
+  const imgB      = slideB.querySelector('img');
+  const timeEl    = document.getElementById('time');
+  const dateEl    = document.getElementById('date');
+  const emptyState= document.getElementById('empty-state');
+  const progWrap  = document.getElementById('progress-wrap');
+  const progBar   = document.getElementById('progress-bar');
+
+  /* --- Shuffle --- */
+  function shuffle(a) {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  /* --- Manifest --- */
+  async function loadManifest() {
+    try {
+      const r = await fetch(MANIFEST_URL + '?_=' + Date.now());
+      if (!r.ok) throw new Error(r.status);
+      const list = await r.json();
+      if (!list.length) throw new Error('empty');
+      photos = shuffle([...list]);
+      idx = 0;
+      emptyState.style.display = 'none';
+      return true;
+    } catch(e) {
+      if (!photos.length) emptyState.style.display = 'flex';
+      return false;
+    }
+  }
+
+  /* --- Ken Burns class --- */
+  function nextKB() {
+    kbCounter = (kbCounter % KB_VARIANTS) + 1;
+    return 'kb-' + kbCounter;
+  }
+
+  /* --- Transition --- */
+  function showPhoto(direction) {
+    if (!photos.length) return;
+    if (direction === 'prev') {
+      idx = idx - 2;
+      if (idx < 0) idx = photos.length + idx;
+    }
+    if (idx >= photos.length) { shuffle(photos); idx = 0; }
+
+    const url = PHOTO_BASE + encodeURIComponent(photos[idx]);
+    idx++;
+
+    const isA       = activeSlide === 'A';
+    const incoming  = isA ? slideB : slideA;
+    const outgoing  = isA ? slideA : slideB;
+    const inImg     = isA ? imgB : imgA;
+
+    inImg.onload = function() {
+      incoming.className = 'slide active ' + nextKB();
+      outgoing.className = 'slide';
+      activeSlide = isA ? 'B' : 'A';
+      startProgress();
+    };
+    inImg.onerror = function() {
+      idx++;
+      if (idx < photos.length) showPhoto();
+    };
+    inImg.src = url;
+  }
+
+  /* --- Progress bar --- */
+  function startProgress() {
+    progBar.style.transition = 'none';
+    progBar.style.width = '0%';
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        progBar.style.transition = 'width ' + (INTERVAL / 1000) + 's linear';
+        progBar.style.width = '100%';
+      });
+    });
+  }
+
+  /* --- Auto advance --- */
+  function scheduleNext() {
+    clearTimeout(timer);
+    timer = setTimeout(() => { showPhoto(); scheduleNext(); }, INTERVAL);
+  }
+
+  /* --- Clock --- */
+  function updateClock() {
+    const now = new Date();
+    timeEl.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    const opts = { weekday: 'long', month: 'long', day: 'numeric' };
+    dateEl.textContent = now.toLocaleDateString(undefined, opts);
+  }
+
+  /* --- Tap anywhere -> go to dashboard --- */
+  document.body.addEventListener('click', function() {
+    window.location.href = DASHBOARD_URL;
+  });
+
+  /* --- Auto-fullscreen on load --- */
+  function tryFullscreen() {
+    if (document.fullscreenElement) return;
+    var el = document.documentElement;
+    var fn = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen;
+    if (fn) fn.call(el).catch(function(){});
+  }
+  tryFullscreen();
+  document.addEventListener('visibilitychange', function() {
+    if (document.visibilityState === 'visible') tryFullscreen();
+  });
+
+  /* --- Wake lock (keep screen on) --- */
+  async function acquireWakeLock() {
+    try {
+      if ('wakeLock' in navigator) {
+        let wl = await navigator.wakeLock.request('screen');
+        document.addEventListener('visibilitychange', async () => {
+          if (document.visibilityState === 'visible') {
+            wl = await navigator.wakeLock.request('screen');
+          }
+        });
+      }
+    } catch(e) {}
+  }
+
+  /* --- Init --- */
+  async function init() {
+    updateClock();
+    setInterval(updateClock, 10000);
+    setInterval(loadManifest, REFRESH_MIN * 60 * 1000);
+    acquireWakeLock();
+
+    await loadManifest();
+    if (photos.length) {
+      imgA.src = PHOTO_BASE + encodeURIComponent(photos[0]);
+      slideA.className = 'slide active ' + nextKB();
+      idx = 1;
+      startProgress();
+      scheduleNext();
+    }
+
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>

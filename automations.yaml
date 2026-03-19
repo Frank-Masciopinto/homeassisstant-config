@@ -1,0 +1,200 @@
+- id: '1771586749900'
+  alias: Downstair bathroom [motion-activated light]
+  description: ''
+  use_blueprint:
+    path: homeassistant/motion_light.yaml
+    input:
+      motion_entity: binary_sensor.motion_sensor_bath_down
+      light_target:
+        entity_id: light.tz3000_tqlv4ug4_ts0001
+      no_motion_wait: 90
+- id: '1771587038627'
+  alias: Corridor Parrots [motion-activated light]
+  description: ''
+  use_blueprint:
+    path: homeassistant/motion_light.yaml
+    input:
+      motion_entity: binary_sensor.tz3000_uw3dadam_ts0202
+      light_target:
+        entity_id: light.corridor_parrots_light
+      no_motion_wait: 90
+- id: '1771592872416'
+  alias: Parrot motion-activated light downstairs sensor
+  description: ''
+  use_blueprint:
+    path: homeassistant/motion_light.yaml
+    input:
+      motion_entity: binary_sensor.motion_sensor_corridor_down
+      light_target:
+        entity_id: light.corridor_parrots_light
+      no_motion_wait: 90
+- id: '1771594047034'
+  alias: outside light when main door opens after sunset
+  description: ''
+  triggers:
+  - type: changed_states
+    device_id: 78530efda170a3f8277f1478858d1c1c
+    entity_id: f126fe986664c5e15e1e8404561b23ff
+    domain: update
+    metadata:
+      secondary: true
+    trigger: device
+  - type: opened
+    device_id: 241ef5403fc812bcb754d725a16c0e45
+    entity_id: 1f033d724d67a25616e0befb1aada83e
+    domain: binary_sensor
+    trigger: device
+  conditions:
+  - condition: sun
+    before: sunrise
+    after: sunset
+  actions:
+  - action: light.turn_on
+    metadata: {}
+    target:
+      entity_id: light.entry_outside_light_2
+    data: {}
+  mode: single
+- id: '1771594101196'
+  alias: outside light  off when main door opens after sunset
+  description: ''
+  triggers:
+  - type: changed_states
+    device_id: 78530efda170a3f8277f1478858d1c1c
+    entity_id: f126fe986664c5e15e1e8404561b23ff
+    domain: update
+    metadata:
+      secondary: true
+    trigger: device
+  - type: not_opened
+    device_id: 241ef5403fc812bcb754d725a16c0e45
+    entity_id: 1f033d724d67a25616e0befb1aada83e
+    domain: binary_sensor
+    trigger: device
+    for:
+      hours: 0
+      minutes: 10
+      seconds: 0
+  conditions:
+  - condition: sun
+    before: sunset
+    after: sunrise
+  actions:
+  - type: turn_off
+    device_id: 28018d47aef685115b46d8d2a2bd8cfd
+    entity_id: 778cf84230cb39a8670bf59537036138
+    domain: light
+  mode: single
+- id: '1771594282274'
+  alias: Heating OFF Downstairs after Midnight
+  description: ''
+  triggers:
+  - trigger: time
+    at: 00:00:00
+    weekday:
+    - sun
+    - mon
+    - wed
+    - thu
+    - fri
+    - tue
+    - sat
+  conditions: []
+  actions:
+  - device_id: e9e4a7249070a2218662ac12edd18281
+    domain: climate
+    entity_id: d34cf7a44e2f28ef82131ee5d0a5be0c
+    type: set_hvac_mode
+    hvac_mode: 'off'
+  - device_id: 935c23be13e6f720834239676cbc1f90
+    domain: climate
+    entity_id: 50ee2a8df7d86cee317df46a97486fe0
+    type: set_hvac_mode
+    hvac_mode: 'off'
+  - device_id: ebed67243b533afafd19612b7923b2ae
+    domain: climate
+    entity_id: 949f607c428ed22086bb4c5b83dd8723
+    type: set_hvac_mode
+    hvac_mode: 'off'
+  - device_id: 2932c51fced8d0dee8f2fc01cc84173a
+    domain: climate
+    entity_id: af0a0746960b62d294e26e0622ce3428
+    type: set_hvac_mode
+    hvac_mode: 'off'
+  - device_id: e16e3aa5cfb56f1634546561ff5b1729
+    domain: climate
+    entity_id: cca20928cb75f23a8776f25e207f058c
+    type: set_hvac_mode
+    hvac_mode: 'off'
+  mode: single
+- id: '1771594522749'
+  alias: Heating ON Downstairs after 6AM
+  description: ''
+  triggers:
+  - trigger: time
+    at: 06:00:00
+    weekday:
+    - sun
+    - mon
+    - wed
+    - thu
+    - fri
+    - tue
+    - sat
+  conditions: []
+  actions:
+  - device_id: e9e4a7249070a2218662ac12edd18281
+    domain: climate
+    entity_id: d34cf7a44e2f28ef82131ee5d0a5be0c
+    type: set_hvac_mode
+    hvac_mode: heat
+  - device_id: 935c23be13e6f720834239676cbc1f90
+    domain: climate
+    entity_id: 50ee2a8df7d86cee317df46a97486fe0
+    type: set_hvac_mode
+    hvac_mode: heat
+  - device_id: ebed67243b533afafd19612b7923b2ae
+    domain: climate
+    entity_id: 949f607c428ed22086bb4c5b83dd8723
+    type: set_hvac_mode
+    hvac_mode: heat
+  - device_id: 2932c51fced8d0dee8f2fc01cc84173a
+    domain: climate
+    entity_id: af0a0746960b62d294e26e0622ce3428
+    type: set_hvac_mode
+    hvac_mode: heat
+  - device_id: e16e3aa5cfb56f1634546561ff5b1729
+    domain: climate
+    entity_id: cca20928cb75f23a8776f25e207f058c
+    type: set_hvac_mode
+    hvac_mode: heat
+  mode: single
+- id: '1771595015111'
+  alias: Turn OFF lights downstairs after 1 AM
+  description: ''
+  triggers:
+  - trigger: time
+    at: 01:00:00
+    weekday:
+    - mon
+    - tue
+    - wed
+    - thu
+    - sat
+    - fri
+    - sun
+  conditions: []
+  actions:
+  - type: turn_off
+    device_id: 05ed1ae62221e73aaf89d009213aa669
+    entity_id: 12ef22c12a9d6a3654bf2e7fa36bf721
+    domain: light
+  - type: turn_off
+    device_id: 0040c6d2609b722b23e18befb960a340
+    entity_id: 9404b2557fa275158f973e83af6d5ecf
+    domain: light
+  - type: turn_off
+    device_id: a27532cc284926385aa2c1f3c1379298
+    entity_id: 8ec7e9b70e8dfc336f4d1daec0ec0a5a
+    domain: light
+  mode: single

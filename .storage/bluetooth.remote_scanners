@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "bluetooth.remote_scanners",
+  "data": {
+    "90:DE:80:F7:0C:D0": {
+      "connectable": true,
+      "expire_seconds": 195.0,
+      "discovered_device_advertisement_datas": {
+        "73:4F:A3:AA:8C:E4": {
+          "device": {
+            "address": "73:4F:A3:AA:8C:E4",
+            "name": null,
+            "rssi": -83,
+            "details": {
+              "source": "90:DE:80:F7:0C:D0",
+              "path": "/org/bluez/hci0/dev_73_4F_A3_AA_8C_E4",
+              "props": {
+                "Adapter": "/org/bluez/hci0"
+              }
+            }
+          },
+          "advertisement_data": {
+            "local_name": null,
+            "manufacturer_data": {
+              "76": "10051a1ca3d341"
+            },
+            "service_data": {},
+            "service_uuids": [],
+            "rssi": -83,
+            "tx_power": 12,
+            "platform_data": []
+          }
+        }
+      },
+      "discovered_device_timestamps": {
+        "73:4F:A3:AA:8C:E4": 1772961837.191975
+      },
+      "discovered_device_raw": {
+        "73:4F:A3:AA:8C:E4": "02011a020a0c0aff4c0010051a1ca3d341"
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "minor_version": 2,
+  "key": "core.label_registry",
+  "data": {
+    "labels": [
+      {
+        "color": "grey",
+        "description": null,
+        "icon": "mdi:shower",
+        "label_id": "above_bathroom_door",
+        "name": "Above Bathroom Door",
+        "created_at": "2025-12-14T12:25:22.733489+00:00",
+        "modified_at": "2025-12-14T12:25:22.733496+00:00"
+      }
+    ]
+  }
+}
